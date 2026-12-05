@@ -1,0 +1,79 @@
+id,priority,parent_pillar,url,primary_keyword,baseline_han,effective_han,target_min_han,deficit,status
+recommend-beginners,S,/recommend/,/recommend/beginners,"新手机场选择",419,10153,10000,0,已通过验收
+recommend-best,S,/recommend/,/recommend/best,"好用的机场",426,10902,10000,0,已通过验收
+recommend-budget,A,/recommend/,/recommend/budget,"2026 性价比机场筛选与单位成本核算指南",186,186,10000,9814,待建设
+recommend-cheap,A,/recommend/,/recommend/cheap,"便宜机场指南",126,126,10000,9874,待建设
+recommend-compare,A,/recommend/,/recommend/compare,"机场品牌对比方法论",268,268,10000,9732,待建设
+recommend-rankings,A,/recommend/,/recommend/rankings,"机场排行榜与商业推荐展示口径说明",287,287,10000,9713,待建设
+recommend-stable,S,/recommend/,/recommend/stable,"VPN机场 / 稳定机场",480,10282,10000,0,已通过验收
+free-free-airports,S,/free/,/free/free-airports,"免费机场",620,10187,10000,0,已通过验收
+free-free-nodes,A,/free/,/free/free-nodes,"免费节点是什么",392,392,10000,9608,待建设
+free-free-vpn-guide,A,/free/,/free/free-vpn-guide,"免费VPN知识",223,223,10000,9777,待建设
+free-free-vs-paid,A,/free/,/free/free-vs-paid,"免费机场与付费机场的区别",177,177,10000,9823,待建设
+free-risks,A,/free/,/free/risks,"免费机场安全吗",425,425,10000,9575,待建设
+free-what-is-gongyi,S,/free/,/free/what-is-gongyi,"公益机场",675,10351,10000,0,已通过验收
+pricing-annual,A,/pricing/,/pricing/annual,"年付机场与折算防坑",295,295,10000,9705,待建设
+pricing-budget-guide,A,/pricing/,/pricing/budget-guide,"机场套餐预算选择",251,251,10000,9749,待建设
+pricing-cheap,S,/pricing/,/pricing/cheap,"便宜机场",85,10235,10000,0,已通过验收
+pricing-high-traffic,A,/pricing/,/pricing/high-traffic,"大流量机场套餐对比（500GB–3000GB/月）",105,105,10000,9895,待建设
+pricing-monthly,S,/pricing/,/pricing/monthly,"月付机场",182,10260,10000,0,已通过验收
+pricing-one-time,A,/pricing/,/pricing/one-time,"一次性流量套餐全解析",123,123,10000,9877,待建设
+pricing-unlimited-time,A,/pricing/,/pricing/unlimited-time,"不限时套餐真的“永久不过期”吗",407,407,10000,9593,待建设
+pricing-value,A,/pricing/,/pricing/value,"机场套餐性价比核算",291,291,10000,9709,待建设
+nodes-bgp,A,/nodes/,/nodes/bgp,"BGP 线路与智能调度解析",282,282,10000,9718,待建设
+nodes-hong-kong,A,/nodes/,/nodes/hong-kong,"香港节点详解",239,239,10000,9761,待建设
+nodes-iepl,A,/nodes/,/nodes/iepl,"IEPL 线路详解",323,323,10000,9677,待建设
+nodes-iplc,A,/nodes/,/nodes/iplc,"IPLC 线路详解",191,191,10000,9809,待建设
+nodes-japan,A,/nodes/,/nodes/japan,"日本节点详解",213,213,10000,9787,待建设
+nodes-recommend,S,/nodes/,/nodes/recommend,"机场节点推荐",119,10133,10000,0,已通过验收
+nodes-relay-vs-direct,A,/nodes/,/nodes/relay-vs-direct,"中转与直连的区别",89,89,10000,9911,待建设
+nodes-singapore,B,/nodes/,/nodes/singapore,"新加坡节点详解",231,231,10000,9769,待建设
+nodes-taiwan,B,/nodes/,/nodes/taiwan,"台湾节点详解",246,246,10000,9754,待建设
+nodes-usa,B,/nodes/,/nodes/usa,"美国节点详解",299,299,10000,9701,待建设
+protocols-hysteria2,B,/protocols/,/protocols/hysteria2,"Hysteria 2 (Hy2) 协议详解",207,207,10000,9793,待建设
+protocols-shadowsocks,B,/protocols/,/protocols/shadowsocks,"Shadowsocks (SS) 协议详解",175,175,10000,9825,待建设
+protocols-trojan,B,/protocols/,/protocols/trojan,"Trojan 协议详解",200,200,10000,9800,待建设
+protocols-vless,B,/protocols/,/protocols/vless,"VLESS 与 VLESS-Reality 协议详解",239,239,10000,9761,待建设
+benchmarks-ai-availability,B,/benchmarks/,/benchmarks/ai-availability,"AI 工具可用性评估",151,151,10000,9849,待建设
+benchmarks-evening-peak-method,B,/benchmarks/,/benchmarks/evening-peak-method,"晚高峰测试方法论",183,183,10000,9817,待建设
+benchmarks-historical-data,B,/benchmarks/,/benchmarks/historical-data,"2026-10-19 历史测速资料汇总与数据口径透明报告",189,189,10000,9811,待建设
+benchmarks-latency-bandwidth,C,/benchmarks/,/benchmarks/latency-bandwidth,"延迟与带宽的真实关系",141,141,10000,9859,待建设
+benchmarks-methodology,C,/benchmarks/,/benchmarks/methodology,"测评方法与证据标准",123,123,10000,9877,待建设
+benchmarks-packet-loss,C,/benchmarks/,/benchmarks/packet-loss,"丢包率与延迟抖动（Jitter）",186,186,10000,9814,待建设
+benchmarks-speed-tests,B,/benchmarks/,/benchmarks/speed-tests,"机场测速指南",217,217,10000,9783,待建设
+benchmarks-streaming,B,/benchmarks/,/benchmarks/streaming,"流媒体可用性解析",248,248,10000,9752,待建设
+benchmarks-topology,C,/benchmarks/,/benchmarks/topology,"线路拓扑观察指南",254,254,10000,9746,待建设
+clients-android,B,/clients/,/clients/android,"Android 安卓机场代理客户端推荐与 NekoBox 下载安全警示",123,123,10000,9877,待建设
+clients-clash-verge-rev,B,/clients/,/clients/clash-verge-rev,"Clash Verge Rev 下载、配置与 TUN 模式教程（Windows / macOS / Linux）",486,486,10000,9514,待建设
+clients-flclash,C,/clients/,/clients/flclash,"FlClash 下载与配置教程",218,218,10000,9782,待建设
+clients-hiddify,C,/clients/,/clients/hiddify,"Hiddify 下载与使用教程",168,168,10000,9832,待建设
+clients-ios,B,/clients/,/clients/ios,"iPhone / iPad (iOS) 机场代理客户端",153,153,10000,9847,待建设
+clients-karing,C,/clients/,/clients/karing,"Karing 下载与配置教程",194,194,10000,9806,待建设
+clients-linux,C,/clients/,/clients/linux,"Linux 机场代理客户端",87,87,10000,9913,待建设
+clients-macos,C,/clients/,/clients/macos,"macOS 苹果电脑机场客户端",142,142,10000,9858,待建设
+clients-openwrt,C,/clients/,/clients/openwrt,"OpenWrt 软路由代理客户端指南",119,119,10000,9881,待建设
+clients-setup-guide,C,/clients/,/clients/setup-guide,"客户端安装与首次配置通用流程（从零到连上网络）",329,329,10000,9671,待建设
+clients-shadowrocket,B,/clients/,/clients/shadowrocket,"Shadowrocket（小火箭）iOS 下载、付费说明与订阅导入教程",419,419,10000,9581,待建设
+clients-sing-box,C,/clients/,/clients/sing-box,"sing-box 官方客户端指南（SFA / SFI / SFM / Desktop）",188,188,10000,9812,待建设
+clients-subscription-guide,S,/clients/,/clients/subscription-guide,"机场订阅",378,10102,10000,0,已通过验收
+clients-v2rayn,B,/clients/,/clients/v2rayn,"v2rayN 下载与多核心教程",362,362,10000,9638,待建设
+clients-windows,B,/clients/,/clients/windows,"Windows 机场代理客户端推荐与下载来源（2026）",115,115,10000,9885,待建设
+troubleshooting-cannot-connect,B,/troubleshooting/,/troubleshooting/cannot-connect,"客户端显示已连接却无法上网怎么办",319,319,10000,9681,待建设
+troubleshooting-connection-error,C,/troubleshooting/,/troubleshooting/connection-error,"机场连接异常三分钟定位法",249,249,10000,9751,待建设
+troubleshooting-dns-issues,B,/troubleshooting/,/troubleshooting/dns-issues,"代理 DNS 与 Fake-IP 问题排查",294,294,10000,9706,待建设
+troubleshooting-node-timeout,B,/troubleshooting/,/troubleshooting/node-timeout,"节点全部超时（Timeout）排查",281,281,10000,9719,待建设
+troubleshooting-subscription-failed,B,/troubleshooting/,/troubleshooting/subscription-failed,"机场订阅失败怎么办",364,364,10000,9636,待建设
+risk-alternatives,B,/risk/,/risk/alternatives,"机场失联或跑路后的替代方案与容灾组合建议",313,313,10000,9687,待建设
+risk-exit-scam,B,/risk/,/risk/exit-scam,"机场跑路风险预防指南",373,373,10000,9627,待建设
+risk-free-node-risks,C,/risk/,/risk/free-node-risks,"免费节点与非官方改包客户端风险深度警告",248,248,10000,9752,待建设
+risk-privacy-security,C,/risk/,/risk/privacy-security,"隐私与安全知识",188,188,10000,9812,待建设
+risk-refund-support,B,/risk/,/risk/refund-support,"机场退款与售后规则说明",276,276,10000,9724,待建设
+reviews-feimaoyun,C,/reviews/,/reviews/feimaoyun,"飞猫云深度评测",523,523,10000,9477,待建设
+reviews-guangsuyun,S,/reviews/,/reviews/guangsuyun,"光速云评测",1406,10138,10000,0,已通过验收
+reviews-muguang,C,/reviews/,/reviews/muguang,"暮光加速深度评测",527,527,10000,9473,待建设
+reviews-weifeng,C,/reviews/,/reviews/weifeng,"微风网络深度评测",449,449,10000,9551,待建设
+brands-guangsuyun-ai-streaming,C,/brands/,/brands/guangsuyun-ai-streaming,"光速云 AI 与流媒体资料核对",574,574,10000,9426,待建设
+brands-guangsuyun-clients,C,/brands/,/brands/guangsuyun-clients,"光速云客户端兼容性",232,232,10000,9768,待建设
+brands-guangsuyun-nodes,C,/brands/,/brands/guangsuyun-nodes,"光速云节点覆盖与 IEPL/IPLC 专线线路口径说明",573,573,10000,9427,待建设
+brands-guangsuyun-pricing,C,/brands/,/brands/guangsuyun-pricing,"光速云套餐价格全解",526,526,10000,9474,待建设
+brands-guangsuyun-vs-competitors,C,/brands/,/brands/guangsuyun-vs-competitors,"光速云对比竞品",364,364,10000,9636,待建设

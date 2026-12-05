@@ -1,0 +1,188 @@
+{
+  "site": "https://gongyijichang.biz",
+  "generatedAt": "2026-12-04",
+  "scope": "10 upgraded Priority S L2 Topic Hubs",
+  "totalQuestions": 30,
+  "questions": [
+    {
+      "topicUrl": "/recommend/beginners",
+      "primaryKeyword": "新手机场选择",
+      "question": "第一次买机场应该选专属客户端还是第三方通用订阅？",
+      "answerExcerpt": "如果完全不想学习配置，专属客户端登录即用最省心（如飞猫云）；但如果以后希望跨多台设备、使用 iOS 小火箭或同时备份多家机场，建议选择像光速云这样同时支持自研客户端和 Clash/Shadowrocket 订阅的品牌。"
+    },
+    {
+      "topicUrl": "/recommend/beginners",
+      "primaryKeyword": "新手机场选择",
+      "question": "第一次买机场大概要花多少钱比较合理？千万不能踩的消费误区是什么？",
+      "answerExcerpt": "新手第一单强烈建议把金额控制在 15 元至 27 元以内选择“1 个月月付”试水（预算极紧张也可考察 5–18 元小月档）。最大的误区是一上来为了贪折扣买两年/三年捆绑长约，或者在百度乱点进号称“永久免费”的未知下载站装木马软件。"
+    },
+    {
+      "topicUrl": "/recommend/beginners",
+      "primaryKeyword": "新手机场选择",
+      "question": "买完订阅之后明明客户端连上绿灯了，为什么微信能发消息但海外网页还是打不开？",
+      "answerExcerpt": "八成是因为只在客户端“导入了配置、测了节点延迟”，却忘记把顶层或左下角的“系统代理（System Proxy）”开关拨到开启状态；或者浏览器里面还开着以前残留的冲突代理扩展。打开系统代理开关并把节点模式设为 Rule（规则）即可。"
+    },
+    {
+      "topicUrl": "/recommend/best",
+      "primaryKeyword": "好用的机场",
+      "question": "判断一家机场是否“好用”最核心的三个硬指标是什么？",
+      "answerExcerpt": "第一是晚高峰 20:00–23:00 的真实可用性与丢包控制；第二是客户端与订阅更新是否顺畅（避免频繁订阅拉取超时）；第三是流量倍率与套餐扣费规则清晰透明。"
+    },
+    {
+      "topicUrl": "/recommend/best",
+      "primaryKeyword": "好用的机场",
+      "question": "测速数字高达几百兆的机场，为什么实际刷网页反而觉得“不好用”？",
+      "answerExcerpt": "测速工具测试的是单次或多线程满载吞吐上限，而网页和 AI 对话依赖的是低首字节响应（TTFB）、稳定不抖动的 DNS 解析与极低 TCP 重传率。如果线路存在短时丢包抖动、IP 纯净度差引发人机验证弹窗，哪怕峰值速度很高，日常体感依然会觉得卡顿烦躁。"
+    },
+    {
+      "topicUrl": "/recommend/best",
+      "primaryKeyword": "好用的机场",
+      "question": "对没有技术背景的纯新手而言，自研客户端和第三方通用客户端哪个更好用？",
+      "answerExcerpt": "如果只在单台手机或笔记本上简单使用且不想折腾分流配置，选择提供一键登录自研端（如光速云、飞猫云、梯子云）的方案上手最快；但若后期打算用 OpenWrt 软路由或定制个性化 AI 分流规则，具备标准第三方订阅兼容性（如光速云 dual 双支持、暮光加速等）长期自由度明显更高。"
+    },
+    {
+      "topicUrl": "/recommend/stable",
+      "primaryKeyword": "VPN机场 / 稳定机场",
+      "question": "为什么很多机场白天很快、晚上 9 点却频繁断流？",
+      "answerExcerpt": "因为普通公网中转在晚高峰 20:00–23:00 面临民用国际出口严重拥塞与运营商 QoS 限速；具备 IEPL/IPLC 内网专线及三网独立优化入口的线路抗拥塞能力通常更强，但仍需以实际环境月付试测为准。"
+    },
+    {
+      "topicUrl": "/recommend/stable",
+      "primaryKeyword": "VPN机场 / 稳定机场",
+      "question": "搜索“VPN机场”时，传统国际 VPN 和中文代理机场稳定性差距在哪？",
+      "answerExcerpt": "传统海外系统级 VPN 多依赖常规 IPSec/WireGuard/OpenVPN 公网直连且缺乏针对国内电信、联通、移动的跨境入口优化，跨境晚高峰极易大面积阻断或高丢包；而采用现代协议（VLESS/Trojan）结合境内多线接入和专线中转的机场，通常能提供显著更高的连贯可用性。"
+    },
+    {
+      "topicUrl": "/recommend/stable",
+      "primaryKeyword": "VPN机场 / 稳定机场",
+      "question": "没有全网连续监控图表时，普通用户如何低成本验证一家机场是否长期稳定？",
+      "answerExcerpt": "首先核查品牌资料中可追溯的早年运营记载与活跃状态（例如 2020 年记录的品牌或持续更新的重点推荐列表），其次坚持首单最低月付，并在自己的本地宽带与常用时段连跑一周 SSH、会议或高并发网页拉取做真实压测。"
+    },
+    {
+      "topicUrl": "/free/free-airports",
+      "primaryKeyword": "免费机场",
+      "question": "为什么不建议把免费机场作为工作和学习的主力网络？",
+      "answerExcerpt": "免费节点普遍面临多人共享导致的晚高峰卡顿、IP 被各大平台（如 ChatGPT/Google）高频风控、节点随时失效以及运营方隐私日志不透明四大问题，不适合承载账号登录、支付或重要工作传输。"
+    },
+    {
+      "topicUrl": "/free/free-airports",
+      "primaryKeyword": "免费机场",
+      "question": "正规商业机场提供的“新人免费试用 1GB–5GB”可以放心体验吗？",
+      "answerExcerpt": "若明确源自透明运行的服务商官网、使用非实名备用邮箱注册且不下载安装不明第三方破解桌面安装包（优先使用纯订阅导进开源 GitHub 原版客户端），短期验证本地宽带连通性风险相对可控；但依然不应在试用线路下登录核心金融或重要工作资产。"
+    },
+    {
+      "topicUrl": "/free/free-airports",
+      "primaryKeyword": "免费机场",
+      "question": "本站为什么不整理出一份所谓“2026 十大永久免费机场最新网址合集”？",
+      "answerExcerpt": "因为开放免密或零门槛免费机场的域名、节点存活周期常以小时或天数计算，静态榜单极快沦为死链甚至被钓鱼网站趁机接管；本站坚持数据实证责任原则，拒绝制造误导用户的失效榜单。"
+    },
+    {
+      "topicUrl": "/free/what-is-gongyi",
+      "primaryKeyword": "公益机场",
+      "question": "公益机场是真的完全免费做慈善吗？",
+      "answerExcerpt": "绝大多数自称“公益机场”的站点并非慈善机构。跨境服务器、BGP 入口和专线流量每月都有硬性账单，真正的志愿分享通常只存在于小圈子或开源限额测试；公开搜索引擎上大量标榜“公益机场”的页面实质上是商业推广或广告变现。"
+    },
+    {
+      "topicUrl": "/free/what-is-gongyi",
+      "primaryKeyword": "公益机场",
+      "question": "公益机场（gongyijichang.biz）网站自己提供免费节点吗？",
+      "answerExcerpt": "不提供。本站是以“公益机场”为识别名称的独立网络知识观察站与评测资料库，不直接运营节点或发放免费订阅。"
+    },
+    {
+      "topicUrl": "/free/what-is-gongyi",
+      "primaryKeyword": "公益机场",
+      "question": "如果手头真的没有预算，只能找公益或低价渠道，怎么把安全风险压到最低？",
+      "answerExcerpt": "第一绝不下载搜索引擎前排流出的不明免密 EXE 或谷歌商店第三方打包应用；第二绝不在免费公共池上登录个人核心网银、主邮箱或绑定手机号账号；第三若每日只需轻量文本检索，可了解正规品牌最低 5–12 元月付小包或百元内清晰年付入门方案以替代高危野节点。"
+    },
+    {
+      "topicUrl": "/pricing/cheap",
+      "primaryKeyword": "便宜机场",
+      "question": "网上经常看到“1元机场”“5.6元机场”，真的能每个月只花5块钱买来当主力用吗？",
+      "answerExcerpt": "需区分两类真相：第一，像小明 Cloud 确实设有明确可查的 ¥5/月（600GB）超低月付入口，但超高性价比大流量往往伴随较高的夜间并发拥堵概率；第二，部分标注约 ¥5.6/月 的产品缺乏完整月付详情，实测中往往属于低容量年包按 12 个月折算的账面均值，甚至存在多层低价面板同质化拼装现象。"
+    },
+    {
+      "topicUrl": "/pricing/cheap",
+      "primaryKeyword": "便宜机场",
+      "question": "百元以内的年付小包（79元至99元一年）值得新手一上来直接买吗？",
+      "answerExcerpt": "如果总预算确实死守在一年不到一百块、每天只查阅少量文字和轻微看视频（月用量不超过 40–69GB），百元内年付确有极高长期性价比。但仍建议购前确认客户端自由度（如光速云 99 元轻量版明确支持 Clash/Shadowrocket，而部分产品只配专属客户端），并留意低总价依然不提供无条件退款保障。"
+    },
+    {
+      "topicUrl": "/pricing/cheap",
+      "primaryKeyword": "便宜机场",
+      "question": "便宜机场最容易在哪些隐藏地方悄悄克扣体验？",
+      "answerExcerpt": "最常见有四点：1) 晚高峰公网路线丢包大幅降速；2) 限制单台或极少设备在线数且严苛封杀多IP并发；3) 优质地区节点暗设 2x–3x 流量倍率扣除；4) 缺乏人工售后渠道或采用全自动化简陋面板，遇阻断切换较被动。"
+    },
+    {
+      "topicUrl": "/pricing/monthly",
+      "primaryKeyword": "月付机场",
+      "question": "既然年付折算下来每个月便宜那么多，为什么还强烈建议第一单选月付？",
+      "answerExcerpt": "因为代理机场不存在无条件电商七天退换货保障，一旦遭遇本地三网水土不服、晚高峰拥塞或服务商短期停运，年付投入的一两百元会立刻沦为不可回收的沉没成本；而选择 15–27 元月付相当于用极小定金把最大停服试错风险牢牢封顶在单月小额开支内。"
+    },
+    {
+      "topicUrl": "/pricing/monthly",
+      "primaryKeyword": "月付机场",
+      "question": "月付套餐里的“每月重置”是按自然月 1 号清零，还是从购买那天起每 30 天顺延重置？",
+      "answerExcerpt": "两大主流面板流派并存：部分沿用自然月 1 号统一重置，也有大量现代面板按购买时刻起算每 30/31 天滚动更新。如果碰到按自然月 1 号重置但你在 25 号才购买的面板，首周期可能只有六天可用时长（或按比例核算），务必下单前在结算确认页看清账单日说明。"
+    },
+    {
+      "topicUrl": "/pricing/monthly",
+      "primaryKeyword": "月付机场",
+      "question": "试用一两个月后觉得确实非常稳定，什么时候适合改买季付或年付？",
+      "answerExcerpt": "建议至少让同一个品牌在你的日常主宽带与手机 5G 网络下，连续跑满两到三个自然月（历经工作日与周末晚高峰及节假日路由波动），确认客服响应积极且不急于靠极低年付大促圈钱后再适度考虑季度或合规年度周期，同时依然不要押入超出个人半年预算的大包。"
+    },
+    {
+      "topicUrl": "/nodes/recommend",
+      "primaryKeyword": "机场节点推荐",
+      "question": "为什么大家都说香港节点最快，可我挂着香港节点一打开 ChatGPT 或 Claude 就直接提示不支持？",
+      "answerExcerpt": "这是海外 AI 服务商依据合规监管与地域服务许可清单主动屏蔽香港归属 IP 段所致，与香港线路本身网速快慢无关。日常检索与开发依赖拉包依然首选香港，但凡涉及 ChatGPT、Claude、Gemini 等主流大模型，必须在分流策略里将对应域名锁定路由至新加坡、日本或美国节点。"
+    },
+    {
+      "topicUrl": "/nodes/recommend",
+      "primaryKeyword": "机场节点推荐",
+      "question": "客户端开了“自动测速择优（url-test）”去跑 AI 或看流媒体，为什么反而容易频繁跳验证码或断会话？",
+      "answerExcerpt": "因为不同国家乃至同一国家不同落地机房 IP 在短时间内频繁自动来回切换，会在目标平台风控模型眼中触发“异地账号异常并发”或“批量代理行为”警报。处理登录态严格的高敏服务，强烈建议手动固定单一高纯净国家/单号节点运行。"
+    },
+    {
+      "topicUrl": "/nodes/recommend",
+      "primaryKeyword": "机场节点推荐",
+      "question": "美国节点物理延迟经常超过 140ms–180ms，是不是在机场节点列表里最没用？",
+      "answerExcerpt": "恰恰相反！在纯文本 AI 连续对话、学术论文检索、Google Scholar、HBO Max / 美区独播片库、北美跨境电商运营及大文件夜间批量下载场景里，150ms 左右的延迟体感几乎毫无卡顿，且美国 IP 资源极为丰富、部分大模型新特性往往首发向美区开放，价值不可替代。"
+    },
+    {
+      "topicUrl": "/clients/subscription-guide",
+      "primaryKeyword": "机场订阅",
+      "question": "机场订阅链接可以随便发给别人或贴到网上吗？",
+      "answerExcerpt": "绝对不可以！订阅链接里面包含您的个人账号身份 Token 与流量计费凭证，一旦泄露给他人，对方可以直接消耗您的流量甚至触发多设备封号。若不慎泄露，请立刻去机场后台“重置订阅链接”。"
+    },
+    {
+      "topicUrl": "/clients/subscription-guide",
+      "primaryKeyword": "机场订阅",
+      "question": "为什么同一条订阅链接，在浏览器打开是一串乱码，导进 Clash 却能自动变成完整分流规则？",
+      "answerExcerpt": "这是订阅分发系统利用 HTTP 请求头中的 User-Agent 字段自动识别客户端类型的机制。浏览器访问通常默认吐出经 Base64 编码后的 URI 节点列表；而 Clash Verge Rev 或 FlClash 发起拉取时带着专属 UA，后端就会自动动态渲染并下发完整的 YAML 配置文件。"
+    },
+    {
+      "topicUrl": "/clients/subscription-guide",
+      "primaryKeyword": "机场订阅",
+      "question": "在线网页版的“订阅转换工具”能放心直接粘贴自己的付费机场链接吗？",
+      "answerExcerpt": "存在明显的凭证泄密隐患。第三方陌生网页转换器后台在技术上能够完整截留明文提交的订阅 URL 和节点密钥。如果非必须使用特定转换规则，应优先选用原厂支持 Clash/sing-box/通用 URI 的现代客户端，或由自己在本地设备部署开源后端转换。"
+    },
+    {
+      "topicUrl": "/reviews/guangsuyun",
+      "primaryKeyword": "光速云评测",
+      "question": "光速云值得直接买三年付 7 折或两年付 75 折吗？",
+      "answerExcerpt": "不建议新手首单直接购买多年付。虽然档案列出了半年9折、年付8折、两年75折、三年7折的折扣说明，但任何机场都存在长期运营变动风险，建议先通过月付极速版（¥25）或轻量版年付（¥99）验证自身宽带晚高峰体验。"
+    },
+    {
+      "topicUrl": "/reviews/guangsuyun",
+      "primaryKeyword": "光速云评测",
+      "question": "光速云的所有套餐都是全 IPLC 独享原生 IP 吗？",
+      "answerExcerpt": "不是。根据资料审计，只有 ¥680/月的“定制套餐”明确标注按需独立部署、独享原生 IP 与独立带宽；极速版标注“全球 IPLC”，而主体通用描述为 IEPL 专线与企业级内网专线。"
+    },
+    {
+      "topicUrl": "/reviews/guangsuyun",
+      "primaryKeyword": "光速云评测",
+      "question": "光速云新人优惠码 AMM 可以用在 ¥99 轻量版年付和 ¥147 永久流量套餐上吗？",
+      "answerExcerpt": "不适用叠加折扣。根据原档案资料清晰披露，“轻量版（99元/年）”与“致敬斯诺克147（147元/247GB）”均明确标注不打折；优惠码 AMM 及半年9折、年付8折等阶梯折扣政策主要面向极速版及常规多周期/高档位，具体结账扣款以实付页面计算为准。"
+    }
+  ]
+}

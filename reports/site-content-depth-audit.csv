@@ -1,0 +1,148 @@
+﻿actualUrl,pageType,rootType,h2Count,effectiveHan,minimumHan,hanDeficit,depthPolicy,exceptionReason,depthStatus
+/about/contact,InfoPage,vp-doc,3,607,0,0,exempt,InfoPage exempted archive/tool/index,EXEMPT
+/about/disclaimer,InfoPage,vp-doc,2,308,0,0,exempt,InfoPage exempted archive/tool/index,EXEMPT
+/about/editorial-policy,InfoPage,vp-doc,3,528,0,0,exempt,InfoPage exempted archive/tool/index,EXEMPT
+/about/,SectionIndex,vp-doc,2,299,0,0,exempt,SectionIndex exempted archive/tool/index,EXEMPT
+/about/sitemap,InfoPage,vp-doc,10,793,0,0,exempt,InfoPage exempted archive/tool/index,EXEMPT
+/articles/billing-reset-cycle,LongTailArticle,marked,27,10148,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/campus-network-tuning,LongTailArticle,marked,21,10332,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/first-purchase-7day-check,LongTailArticle,marked,20,10863,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/guangsuyun-plan-comparison,LongTailArticle,marked,20,11228,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/hk-node-chatgpt-limit,LongTailArticle,marked,22,10260,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/how-to-verify-iepl,LongTailArticle,marked,23,10001,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/,SectionIndex,vp-doc,3,196,0,0,exempt,SectionIndex exempted archive/tool/index,EXEMPT
+/articles/low-budget-usage-math,LongTailArticle,marked,22,10102,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/reset-subscription-token,LongTailArticle,marked,24,10531,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/spot-fake-gongyi-nodes,LongTailArticle,marked,24,10653,10000,0,V5-L3-LongTailArticle,,PASS
+/articles/yaml-vs-base64-sub,LongTailArticle,marked,22,10148,10000,0,V5-L3-LongTailArticle,,PASS
+/benchmarks/ai-availability,TopicHub,marked,37,10019,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/benchmarks/evening-peak-method,TopicHub,marked,36,10011,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/benchmarks/historical-data,TopicHub,marked,36,10006,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/benchmarks/,PillarPage,marked,22,10011,10000,0,V5-L1-Pillar,,PASS
+/benchmarks/latency-bandwidth,TopicHub,marked,23,10025,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/benchmarks/methodology,TopicHub,marked,23,10056,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/benchmarks/packet-loss,TopicHub,marked,22,10045,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/benchmarks/speed-tests,TopicHub,marked,35,10002,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/benchmarks/streaming,TopicHub,marked,36,10005,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/benchmarks/topology,TopicHub,marked,21,10067,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/brands/bianyuanjiedian,BrandProfile,vp-doc,1,644,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/dalaoyun,BrandProfile,vp-doc,3,1049,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/ermaoyun,BrandProfile,vp-doc,3,999,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/feimaoyun,BrandProfile,vp-doc,3,1030,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/firefly,BrandProfile,vp-doc,1,771,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/guangnianti,BrandProfile,vp-doc,3,879,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/guangsuyun-ai-streaming,BrandDeepDive,marked,20,10645,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/brands/guangsuyun-clients,BrandDeepDive,marked,22,10363,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/brands/guangsuyun-nodes,BrandDeepDive,marked,21,10441,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/brands/guangsuyun-pricing,BrandDeepDive,marked,21,10088,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/brands/guangsuyun-vs-competitors,Comparison,marked,24,10424,10000,0,V5-L3-Comparison,,PASS
+/brands/guangsuyun,BrandProfile,vp-doc,3,1425,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/huanqiuti,BrandProfile,vp-doc,3,882,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/,PillarPage,marked,20,10226,10000,0,V5-L1-Pillar,,PASS
+/brands/jilianyun,BrandProfile,vp-doc,3,1014,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/kexinyun,BrandProfile,vp-doc,3,981,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/kuaili,BrandProfile,vp-doc,4,1113,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/langwang,BrandProfile,vp-doc,1,656,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/lingdongyun,BrandProfile,vp-doc,1,815,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/lingmao,BrandProfile,vp-doc,3,1136,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/liulianyun,BrandProfile,vp-doc,3,989,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/muguang,BrandProfile,vp-doc,3,1050,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/quanqiuyun,BrandProfile,vp-doc,1,723,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/shandianshu,BrandProfile,vp-doc,1,597,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/shanyue,BrandProfile,vp-doc,1,721,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/shenxing,BrandProfile,vp-doc,1,638,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/sogoyun,BrandProfile,vp-doc,1,717,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/sujie,BrandProfile,vp-doc,3,983,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/tiziyun,BrandProfile,vp-doc,1,726,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/u1s1,BrandProfile,vp-doc,3,997,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/weifeng,BrandProfile,vp-doc,2,845,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/weituyun,BrandProfile,vp-doc,3,985,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/wuyoulianjie,BrandProfile,vp-doc,1,787,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/xiaoming-cloud,BrandProfile,vp-doc,3,1118,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/xingdaomeng,BrandProfile,vp-doc,3,1081,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/yifanyun,BrandProfile,vp-doc,3,1083,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/yinxingren,BrandProfile,vp-doc,3,1051,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/yunjiexian,BrandProfile,vp-doc,1,585,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/brands/yuzhouyun,BrandProfile,vp-doc,1,729,0,0,exempt,BrandProfile exempted archive/tool/index,EXEMPT
+/clients/android,TopicHub,marked,47,10008,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/clients/clash-verge-rev,TopicHub,marked,49,10009,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/clients/flclash,TopicHub,marked,23,10777,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/hiddify,TopicHub,marked,24,10680,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/,PillarPage,marked,23,10068,10000,0,V5-L1-Pillar,,PASS
+/clients/ios,TopicHub,marked,46,10022,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/clients/karing,TopicHub,marked,23,10460,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/linux,TopicHub,marked,23,10242,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/macos,TopicHub,marked,22,10307,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/openwrt,TopicHub,marked,20,11009,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/setup-guide,TopicHub,marked,20,11957,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/shadowrocket,TopicHub,marked,48,10015,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/clients/sing-box,TopicHub,marked,20,10727,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/clients/subscription-guide,TopicHub,marked,18,10173,10000,0,V5-L2-PriorityS,,PASS
+/clients/v2rayn,TopicHub,marked,48,10006,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/clients/windows,TopicHub,marked,23,10031,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/free/free-airports,TopicHub,marked,20,10187,10000,0,V5-L2-PriorityS,,PASS
+/free/free-nodes,TopicHub,marked,31,10015,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/free/free-vpn-guide,TopicHub,marked,29,10050,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/free/free-vs-paid,TopicHub,marked,27,10004,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/free/,PillarPage,marked,18,10570,10000,0,V5-L1-Pillar,,PASS
+/free/risks,TopicHub,marked,25,10081,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/free/what-is-gongyi,TopicHub,marked,19,10402,10000,0,V5-L2-PriorityS,,PASS
+/,Home,missing,0,0,0,0,exempt,Home exempted archive/tool/index,EXEMPT
+/nodes/bgp,TopicHub,marked,30,10078,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/nodes/hong-kong,TopicHub,marked,31,10052,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/nodes/iepl,TopicHub,marked,28,10024,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/nodes/,PillarPage,marked,20,10026,10000,0,V5-L1-Pillar,,PASS
+/nodes/iplc,TopicHub,marked,28,10023,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/nodes/japan,TopicHub,marked,32,10068,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/nodes/recommend,TopicHub,marked,20,10162,10000,0,V5-L2-PriorityS,,PASS
+/nodes/relay-vs-direct,TopicHub,marked,31,10058,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/nodes/singapore,TopicHub,marked,23,10006,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/nodes/taiwan,TopicHub,marked,21,10017,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/nodes/usa,TopicHub,marked,23,10037,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/pricing/annual,TopicHub,marked,27,10034,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/pricing/budget-guide,TopicHub,marked,31,10019,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/pricing/cheap,TopicHub,marked,21,10267,10000,0,V5-L2-PriorityS,,PASS
+/pricing/high-traffic,TopicHub,marked,32,10000,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/pricing/,PillarPage,marked,21,10107,10000,0,V5-L1-Pillar,,PASS
+/pricing/monthly,TopicHub,marked,22,10301,10000,0,V5-L2-PriorityS,,PASS
+/pricing/one-time,TopicHub,marked,34,10031,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/pricing/unlimited-time,TopicHub,marked,31,10007,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/pricing/value,TopicHub,marked,35,10010,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/protocols/hysteria2,TopicHub,marked,24,10005,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/protocols/,PillarPage,marked,22,11147,10000,0,V5-L1-Pillar,,PASS
+/protocols/shadowsocks,TopicHub,marked,23,10040,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/protocols/trojan,TopicHub,marked,25,10068,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/protocols/vless,TopicHub,marked,24,10045,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/recommend/beginners,TopicHub,marked,21,10206,10000,0,V5-L2-PriorityS,,PASS
+/recommend/best,TopicHub,marked,17,10902,10000,0,V5-L2-PriorityS,,PASS
+/recommend/budget,TopicHub,marked,41,10010,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/recommend/cheap,TopicHub,marked,36,10012,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/recommend/compare,TopicHub,marked,35,10041,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/recommend/,PillarPage,marked,14,11340,10000,0,V5-L1-Pillar,,PASS
+/recommend/rankings,TopicHub,marked,39,10008,10000,0,V5-L2-BacklogDebt,Priority A L2 backlog,PASS
+/recommend/stable,TopicHub,marked,20,10326,10000,0,V5-L2-PriorityS,,PASS
+/reviews/feimaoyun,BrandReview,marked,26,10270,10000,0,V5-L3-BrandReview,,PASS
+/reviews/guangsuyun,BrandReview,marked,23,10179,10000,0,V5-L3-BrandReview,,PASS
+/reviews/,SectionIndex,vp-doc,1,326,0,0,exempt,SectionIndex exempted archive/tool/index,EXEMPT
+/reviews/muguang,BrandReview,marked,27,10040,10000,0,V5-L3-BrandReview,,PASS
+/reviews/weifeng,BrandReview,marked,30,10143,10000,0,V5-L3-BrandReview,,PASS
+/risk/alternatives,TopicHub,marked,18,10038,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/risk/exit-scam,TopicHub,marked,21,10032,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/risk/free-node-risks,TopicHub,marked,20,11052,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/risk/,PillarPage,marked,22,12686,10000,0,V5-L1-Pillar,,PASS
+/risk/privacy-security,TopicHub,marked,20,12135,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/risk/refund-support,TopicHub,marked,19,10065,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/tools/brand-compare,Tool,vp-doc,0,34,0,0,exempt,Tool exempted archive/tool/index,EXEMPT
+/tools/brand-filter,Tool,vp-doc,0,2854,0,0,exempt,Tool exempted archive/tool/index,EXEMPT
+/tools/budget-calculator,Tool,vp-doc,0,57,0,0,exempt,Tool exempted archive/tool/index,EXEMPT
+/tools/client-compatibility,Tool,vp-doc,0,49,0,0,exempt,Tool exempted archive/tool/index,EXEMPT
+/tools/,SectionIndex,vp-doc,1,286,0,0,exempt,SectionIndex exempted archive/tool/index,EXEMPT
+/tools/price-compare,Tool,vp-doc,0,47,0,0,exempt,Tool exempted archive/tool/index,EXEMPT
+/tools/region-guide,Tool,vp-doc,1,414,0,0,exempt,Tool exempted archive/tool/index,EXEMPT
+/tools/traffic-calculator,Tool,vp-doc,2,222,0,0,exempt,Tool exempted archive/tool/index,EXEMPT
+/troubleshooting/cannot-connect,TopicHub,marked,24,10022,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/troubleshooting/connection-error,TopicHub,marked,19,10046,10000,0,V5-L2-BacklogDebt,Priority C L2 backlog,PASS
+/troubleshooting/dns-issues,TopicHub,marked,20,10043,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/troubleshooting/,PillarPage,marked,24,11071,10000,0,V5-L1-Pillar,,PASS
+/troubleshooting/node-timeout,TopicHub,marked,23,10061,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS
+/troubleshooting/subscription-failed,TopicHub,marked,19,10015,10000,0,V5-L2-BacklogDebt,Priority B L2 backlog,PASS

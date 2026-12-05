@@ -1,0 +1,30 @@
+{
+  "auditedAt": "2026-12-05T13:24:00+08:00",
+  "site": "https://gongyijichang.biz",
+  "gates": {
+    "A_contentIntegrity": {
+      "status": "pass",
+      "evidence": "L1 10/10 PASS (10011-12686), L2 78/78 PASS (S 10/10, A 20/20, B 25/25, C 23/23; 10000-12135), L3 15/15 PASS (4 BrandReview + 1 Comparison + 10 LongTailArticle; 10001-11228), audit:site:strict v5CertifiedPass 34/34 PASS, l2BacklogDebtCount=0, 0 duplicate blocks, 0 regression. Thin trust/tool pages (/about/editorial-policy, /about/contact, /tools/traffic-calculator, /tools/region-guide) enriched to 569-794 Han."
+    },
+    "B_knowledgeAndSearchIntent": {
+      "status": "pass",
+      "evidence": "147 canonical URLs mapped 1:1 in reports/keyword-ownership.csv; cannibalizationCandidatesCount=0; 101 FAQPage pages (373 questions) normalized for q/question and a/answer and rendered visibly via FaqSection.vue with <details>/<summary> (faqEmptyFieldCount=0, faqHiddenCount=0); editorial disclosure and historical speed limits preserved."
+    },
+    "C_internalLinksAndGraph": {
+      "status": "pass",
+      "evidence": "totalEdges=21059 (internalOccurrences=16481, contentInternalOccurrences=7039, externalEdges=295); brokenLinksCount=0, brokenFragmentsCount=0, nonCanonicalLinksCount=0, missingParentBacklinksCount=0, missingParentOutlinksCount=0, fullOrphansCount=0, contentOrphansCount=0, fullUnreachableCount=0, contentUnreachableCount=0, contentDepthGt3Count=0."
+    },
+    "D_technicalAndCommercial": {
+      "status": "pass",
+      "evidence": "validate-brands.mjs PASS (33 brands, commercial order 1-14, 光速云 URL & AMM verified), vitepress build 7.55s (0 errors), Pagefind v1.6.0 data-pagefind-body indexed 147 pages / 165988 words, sitemap.xml 147 URLs, upgraded seo-audit.mjs 0 errors (397 JSON-LD blocks, imgNoAltCount=0), audit:prelaunch LOCAL_PASS (blockers=0, warnings=1 HTACCESS_HTTPS_COMMENTED), affiliateLinks=112 with rel=\"nofollow sponsored noopener\" (0 issues), preview port 4173 HTTP 200/404 verified. Stage: awaiting-deployment."
+    }
+  },
+  "reproducibleCommands": [
+    "npm run build:all",
+    "npm run audit:site:strict",
+    "npm run audit:prelaunch",
+    "node scripts/audit-pillar-content.mjs",
+    "node scripts/audit-secondary-content.mjs",
+    "node scripts/audit-third-level-content.mjs"
+  ]
+}

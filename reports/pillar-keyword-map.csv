@@ -1,0 +1,11 @@
+priority,url,primary_keyword,secondary_keywords,search_intent,baseline_han,after_ssr_han,h2_count,status
+S,/recommend/,"机场推荐","好用机场,机场VPN,机场排行榜,性价比机场","商业决策与综合选型",753,11280,14,PASS
+S,/free/,"公益机场","免费机场,免费节点,免费VPN知识,公益机场指南","概念辨析与科普避坑",232,10537,18,PASS
+S,/brands/,"机场品牌库","全部机场品牌,机场品牌档案,机场品牌评测,品牌状态","品牌目录检索与档案查证",99,10226,22,PASS
+S,/pricing/,"机场价格","机场套餐,便宜机场,月付机场,年付机场,不限时套餐","价格比较与成本核算",139,10107,21,PASS
+A,/nodes/,"机场节点","香港节点,日本节点,新加坡节点,IEPL线路,IPLC线路","节点地域与传输线路选型",315,10026,20,PASS
+A,/clients/,"代理客户端","机场订阅,Clash Verge Rev,v2rayN,Shadowrocket,FlClash","客户端适配与订阅导入教程",267,10068,24,PASS
+A,/benchmarks/,"机场测评","机场测速,晚高峰测速,AI可用性,流媒体解锁","测试方法论与历史数据校验",360,10011,22,PASS
+B,/troubleshooting/,"订阅失败","节点超时,无法连接,DNS泄露,假死排错","故障分级诊断与自助修复",219,11071,24,PASS
+B,/risk/,"机场跑路风险","退款售后,免费节点风险,隐私边界,替代方案","消费防雷与风控冗余策略",247,12686,23,PASS
+B,/protocols/,"VLESS协议","Trojan,Shadowsocks,Hysteria 2,Reality","代理协议原理与场景适配",117,11147,23,PASS

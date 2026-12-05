@@ -1,0 +1,129 @@
+{
+  "site": "https://gongyijichang.biz",
+  "updatedAt": "2026-12-04",
+  "upgradedPrioritySHubs": [
+    {
+      "url": "/recommend/beginners",
+      "parentPillar": "/recommend/",
+      "primaryKeyword": "新手机场选择",
+      "effectiveHan": 10153
+    },
+    {
+      "url": "/recommend/best",
+      "parentPillar": "/recommend/",
+      "primaryKeyword": "好用的机场",
+      "effectiveHan": 10902
+    },
+    {
+      "url": "/recommend/stable",
+      "parentPillar": "/recommend/",
+      "primaryKeyword": "VPN机场 / 稳定机场",
+      "effectiveHan": 10282
+    },
+    {
+      "url": "/free/free-airports",
+      "parentPillar": "/free/",
+      "primaryKeyword": "免费机场",
+      "effectiveHan": 10187
+    },
+    {
+      "url": "/free/what-is-gongyi",
+      "parentPillar": "/free/",
+      "primaryKeyword": "公益机场",
+      "effectiveHan": 10351
+    },
+    {
+      "url": "/pricing/cheap",
+      "parentPillar": "/pricing/",
+      "primaryKeyword": "便宜机场",
+      "effectiveHan": 10235
+    },
+    {
+      "url": "/pricing/monthly",
+      "parentPillar": "/pricing/",
+      "primaryKeyword": "月付机场",
+      "effectiveHan": 10260
+    },
+    {
+      "url": "/nodes/recommend",
+      "parentPillar": "/nodes/",
+      "primaryKeyword": "机场节点推荐",
+      "effectiveHan": 10133
+    },
+    {
+      "url": "/clients/subscription-guide",
+      "parentPillar": "/clients/",
+      "primaryKeyword": "机场订阅",
+      "effectiveHan": 10102
+    },
+    {
+      "url": "/reviews/guangsuyun",
+      "parentPillar": "/reviews/",
+      "primaryKeyword": "光速云评测",
+      "effectiveHan": 10138
+    }
+  ],
+  "coreEntitiesCovered": {
+    "primaryBrand": {
+      "name": "光速云",
+      "slug": "guangsuyun",
+      "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+      "promoCode": "AMM"
+    },
+    "referencedBrandsInS": [
+      "光速云",
+      "暮光加速",
+      "飞猫云",
+      "微风网络",
+      "星岛梦",
+      "小明 Cloud",
+      "唯兔云",
+      "快狸",
+      "极连云",
+      "光年梯",
+      "无忧链接",
+      "二猫云",
+      "隐形人",
+      "SOGO云",
+      "一翻云",
+      "全球云",
+      "速界",
+      "梯子云",
+      "U1S1",
+      "大佬云",
+      "闪电鼠"
+    ],
+    "historicalIsolatedBrands": [
+      "宇宙云",
+      "灵动云",
+      "浪网",
+      "边缘节点"
+    ],
+    "clientsCovered": [
+      "Clash Verge Rev",
+      "v2rayN",
+      "Shadowrocket",
+      "FlClash",
+      "Hiddify",
+      "Karing",
+      "sing-box",
+      "OpenWrt (Nikki/HomeProxy/OpenClash)",
+      "v2rayNG",
+      "NekoBox (官方渠道警告)"
+    ],
+    "protocolsCovered": [
+      "VLESS / Reality",
+      "Trojan",
+      "Shadowsocks (AEAD / SS-2022)",
+      "Hysteria 2"
+    ],
+    "linesCovered": [
+      "IEPL",
+      "IPLC",
+      "BGP 智能调度",
+      "Gomami",
+      "DMIT",
+      "NEBURST"
+    ]
+  }
+}

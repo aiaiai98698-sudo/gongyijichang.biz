@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-12-04",
+  "clusters": [
+    {
+      "id": "cluster-reviews",
+      "name": "重点商业品牌深度评测矩阵",
+      "items": [
+        "review-guangsuyun",
+        "review-muguang",
+        "review-feimaoyun",
+        "review-weifeng",
+        "compare-guangsuyun-vs-competitors"
+      ]
+    },
+    {
+      "id": "cluster-articles-p1",
+      "name": "P1 核心技术/计费/风控长尾文章集群",
+      "items": [
+        "L3-01",
+        "L3-02",
+        "L3-03",
+        "L3-04"
+      ]
+    },
+    {
+      "id": "cluster-articles-backlog",
+      "name": "P2 扩展场景待建设集群",
+      "items": [
+        "L3-05",
+        "L3-06",
+        "L3-07",
+        "L3-08",
+        "L3-09",
+        "L3-10"
+      ]
+    }
+  ]
+}

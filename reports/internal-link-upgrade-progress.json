@@ -1,0 +1,13 @@
+{
+  "site": "https://gongyijichang.biz",
+  "updatedAt": "2026-12-04T21:55:00+08:00",
+  "baselineSnapshot": "reports/site-baseline-snapshot.json",
+  "finalSummary": "reports/site-audit-summary.json",
+  "phases": {
+    "stage1_inventoryAndAuditScript": { "status": "verified", "artifact": "scripts/audit-site-content-links.mjs" },
+    "stage2_baselineOrphansDepthCannibalization": { "status": "verified", "findings": "4 broken links, 1 broken fragment, 1953 non-canonical trailing slashes, 110 missing child->parent & 8 parent->child content gaps, 5 non-conflicting structural pairs" },
+    "stage3_urlAndFragmentRepairs": { "status": "verified", "fixes": ["docs/articles/index.md", "docs/clients/v2rayn.md (#android)", "scripts/seo-audit.mjs (.isFile)"] },
+    "stage4_canonicalAndBidirectionalRelations": { "status": "verified", "fixes": ["docs/.vitepress/config.ts", "docs/.vitepress/theme/Layout.vue", "scripts/generate-sitemap.mjs", "data/topic-entity-relations.ts", "docs/.vitepress/components/RelatedKnowledgeHub.vue", "docs/free/index.md", "docs/recommend/index.md", "docs/about/index.md", "docs/about/sitemap.md"] },
+    "stage5_seoIndexingAndFourGates": { "status": "verified_local_build_and_preview", "productionDeployStatus": "not_executed_pending_user", "searchEngineSubmissionStatus": "not_executed_pending_user" }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "site": "https://gongyijichang.biz",
+  "thresholdHan": 10000,
+  "updatedAt": "2026-12-04",
+  "pillars": {
+    "recommend": {
+      "url": "/recommend/",
+      "priority": "S",
+      "baselineHan": 753,
+      "currentHan": 11280,
+      "targetHan": 12000,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+      "notes": "SSR有效汉字实测11280，14个H2章节，0重复段，通过万字验收"
+    },
+    "free": {
+      "url": "/free/",
+      "priority": "S",
+      "baselineHan": 232,
+      "currentHan": 10537,
+      "targetHan": 11500,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+      "notes": "SSR有效汉字实测10537，18个H2章节，0重复段，通过万字验收"
+    },
+    "brands": {
+      "url": "/brands/",
+      "priority": "S",
+      "baselineHan": 99,
+      "currentHan": 10226,
+      "targetHan": 11500,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+      "notes": "SSR有效汉字实测10226，20个H2章节，0重复段，通过万字验收"
+    },
+    "pricing": {
+      "url": "/pricing/",
+      "priority": "S",
+      "baselineHan": 139,
+      "currentHan": 10107,
+      "targetHan": 11500,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21],
+      "notes": "SSR有效汉字实测10107，21个H2章节，0重复段，通过万字验收"
+    },
+    "nodes": {
+      "url": "/nodes/",
+      "priority": "A",
+      "baselineHan": 315,
+      "currentHan": 10026,
+      "targetHan": 11500,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+      "notes": "SSR有效汉字实测10026，20个H2章节，0重复段，通过万字验收"
+    },
+    "clients": {
+      "url": "/clients/",
+      "priority": "A",
+      "baselineHan": 267,
+      "currentHan": 10068,
+      "targetHan": 11500,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+      "notes": "SSR有效汉字实测10068，23个H2章节，0重复段，通过万字验收"
+    },
+    "benchmarks": {
+      "url": "/benchmarks/",
+      "priority": "A",
+      "baselineHan": 360,
+      "currentHan": 10011,
+      "targetHan": 11500,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+      "notes": "SSR有效汉字实测10011，22个H2章节，0重复段，通过万字验收"
+    },
+    "troubleshooting": {
+      "url": "/troubleshooting/",
+      "priority": "B",
+      "baselineHan": 219,
+      "currentHan": 11071,
+      "targetHan": 11000,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+      "notes": "SSR有效汉字实测11071，24个H2章节，0重复段，通过万字验收"
+    },
+    "risk": {
+      "url": "/risk/",
+      "priority": "B",
+      "baselineHan": 247,
+      "currentHan": 12686,
+      "targetHan": 11000,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+      "notes": "SSR有效汉字实测12686，22个H2章节，0重复段，通过万字验收"
+    },
+    "protocols": {
+      "url": "/protocols/",
+      "priority": "B",
+      "baselineHan": 117,
+      "currentHan": 11147,
+      "targetHan": 11000,
+      "status": "accepted",
+      "completedChapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+      "notes": "SSR有效汉字实测11147，22个H2章节，0重复段，通过万字验收"
+    }
+  }
+}

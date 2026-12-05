@@ -1,0 +1,16 @@
+article_id,priority,content_type,primary_keyword,secondary_keywords,search_intent,parent_pillar,parent_topic,target_url,min_han_chars,status
+review-guangsuyun,S,BrandReview,"光速云评测","光速云怎么样,光速云优惠码AMM,光速云99元轻量版,光速云147永久套餐","Commercial Investigation",/brands/,/reviews/,/reviews/guangsuyun,10000,accepted
+review-muguang,S,BrandReview,"暮光加速评测","暮光云怎么样,暮光加速BGP,暮光加速优惠码,暮光1500G大流量","Commercial Investigation",/brands/,/reviews/,/reviews/muguang,10000,pending
+review-feimaoyun,S,BrandReview,"飞猫云评测","飞猫云怎么样,飞猫云学生版84元,飞猫云专属客户端,flycat888","Commercial Investigation",/brands/,/reviews/,/reviews/feimaoyun,10000,pending
+review-weifeng,S,BrandReview,"微风网络评测","微风网络怎么样,微风27元200G,微风IEPL VLESS,flat888","Commercial Investigation",/brands/,/reviews/,/reviews/weifeng,10000,pending
+compare-guangsuyun-vs-competitors,S,Comparison,"光速云对比竞品","光速云和暮光加速哪个好,光速云对比飞猫云微风网络星岛梦,机场横向对比","Comparison",/brands/,/recommend/compare,/brands/guangsuyun-vs-competitors,10000,pending
+L3-01,S,LongTailArticle,"IEPL专线判断方法","怎么验证是不是真IEPL专线,IEPL和普通中转区别实测,晚高峰丢包怎么测","How-to",/nodes/,/nodes/iepl,/articles/how-to-verify-iepl,10000,pending
+L3-02,S,LongTailArticle,"机场流量重置时间","月付机场几号重置流量,自然月1号重置vs购买日顺延30天,机场续费覆盖陷阱","Informational",/pricing/,/pricing/monthly,/articles/billing-reset-cycle,10000,pending
+L3-03,S,LongTailArticle,"机场订阅token泄露","订阅链接泄露了怎么办,机场流量莫名偷跑,重置订阅链接教程","Troubleshooting",/clients/,/clients/subscription-guide,/articles/reset-subscription-token,10000,pending
+L3-04,S,LongTailArticle,"香港节点ChatGPT限制","为什么香港节点用不了ChatGPT,Claude地区不支持怎么办,AI域名分流固定设置","Troubleshooting",/nodes/,/nodes/recommend,/articles/hk-node-chatgpt-limit,10000,pending
+L3-05,A,LongTailArticle,"校园网机场丢包","","Long-tail",/,/recommend/stable,/articles/campus-network-tuning,10000,backlog
+L3-06,A,LongTailArticle,"Clash订阅和通用订阅区别","","Long-tail",/,/clients/subscription-guide,/articles/yaml-vs-base64-sub,10000,backlog
+L3-07,A,LongTailArticle,"便宜机场能用吗","","Long-tail",/,/pricing/cheap,/articles/low-budget-usage-math,10000,backlog
+L3-08,A,LongTailArticle,"公益机场真假辨别","","Long-tail",/,/free/what-is-gongyi,/articles/spot-fake-gongyi-nodes,10000,backlog
+L3-09,A,LongTailArticle,"新手首购机场测试","","Long-tail",/,/recommend/beginners,/articles/first-purchase-7day-check,10000,backlog
+L3-10,A,LongTailArticle,"光速云套餐怎么选","","Long-tail",/,/reviews/guangsuyun,/articles/guangsuyun-plan-comparison,10000,backlog

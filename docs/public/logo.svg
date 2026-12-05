@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" fill="none">
+  <rect x="2" y="4" width="44" height="44" rx="11" fill="#0F2942"/>
+  <circle cx="24" cy="26" r="14" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1.75"/>
+  <circle cx="24" cy="26" r="8.5" stroke="#0D9488" stroke-width="1.75" stroke-dasharray="3.5 2.5"/>
+  <path d="M12 26H19M29 26H36M24 14V21M24 31V38" stroke="#38BDF8" stroke-width="1.75" stroke-linecap="round"/>
+  <circle cx="24" cy="26" r="3.2" fill="#14B8A6"/>
+  <circle cx="12" cy="26" r="1.8" fill="#F8FAFC"/>
+  <circle cx="36" cy="26" r="1.8" fill="#F8FAFC"/>
+  <text x="58" y="25" fill="#0F2942" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">公益机场</text>
+  <text x="58" y="41" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.8">GONGYI OBSERVATORY</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "updatedAt": "2026-12-05T12:00:00+08:00",
+  "note": "内链升级专项本身不重跑前序万字扩写；历史欠账单独队列追踪，V5已认证页面回归为0。",
+  "v5RegressionItems": [],
+  "historicalL2BacklogCount": 0,
+  "historicalL2BacklogSampleTop10": [],
+  "historicalL2Backlog": [],
+  "l3PendingBacklogCount": 0,
+  "l3PendingBacklog": []
+}

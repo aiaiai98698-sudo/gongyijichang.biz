@@ -1,0 +1,204 @@
+{
+  "auditedAt": "2026-12-05T05:23:30.610Z",
+  "site": "https://gongyijichang.biz",
+  "status": "LOCAL_PASS",
+  "counts": {
+    "htmlFilesIncl404": 148,
+    "contentPages": 147,
+    "sitemapUrls": 147,
+    "canonicalPassCount": 147,
+    "uniqueTitles": 147,
+    "uniqueDescriptions": 147,
+    "longTitleCount": 21,
+    "schemaCount": 397,
+    "faqSchemaPages": 101,
+    "faqQuestionCount": 373,
+    "faqDetailsPages": 101,
+    "faqEmptyFieldCount": 0,
+    "faqHiddenCount": 0,
+    "imgNoAltCount": 0,
+    "emptyAnchorCount": 0,
+    "trackingScriptCount": 0,
+    "affLinksChecked": 112,
+    "affMissingRelCount": 0,
+    "thinPageCount": 46
+  },
+  "infrastructure": {
+    "hasSitemap": true,
+    "hasRobots": true,
+    "hasHtaccess": true,
+    "htaccessHttpsCommented": true,
+    "hasPagefind": true,
+    "hasHtmlSitemap": true,
+    "csvParityOk": true
+  },
+  "siteLinkAudit": {
+    "auditedAt": "2026-12-05T05:23:21.076Z",
+    "totalEdges": 21059,
+    "brokenLinksCount": 0,
+    "brokenFragmentsCount": 0,
+    "nonCanonicalLinksCount": 0,
+    "fullOrphansCount": 0,
+    "contentOrphansCount": 0,
+    "cannibalizationCandidatesCount": 0,
+    "l2BacklogDebtCount": 0
+  },
+  "blockers": [],
+  "warningsCount": 1,
+  "warningsSample": [
+    {
+      "level": "B",
+      "code": "HTACCESS_HTTPS_COMMENTED",
+      "detail": ".htaccess HTTPS/www 301 rule is commented out (must be enabled on Apache production or handled via CDN edge)"
+    }
+  ],
+  "thinPagesSmallest10": [
+    {
+      "url": "https://gongyijichang.biz/tools/",
+      "hanCount": 325
+    },
+    {
+      "url": "https://gongyijichang.biz/about/",
+      "hanCount": 334
+    },
+    {
+      "url": "https://gongyijichang.biz/about/disclaimer",
+      "hanCount": 339
+    },
+    {
+      "url": "https://gongyijichang.biz/reviews/",
+      "hanCount": 347
+    },
+    {
+      "url": "https://gongyijichang.biz/tools/traffic-calculator",
+      "hanCount": 569
+    },
+    {
+      "url": "https://gongyijichang.biz/tools/region-guide",
+      "hanCount": 613
+    },
+    {
+      "url": "https://gongyijichang.biz/about/contact",
+      "hanCount": 655
+    },
+    {
+      "url": "https://gongyijichang.biz/articles/",
+      "hanCount": 789
+    },
+    {
+      "url": "https://gongyijichang.biz/about/editorial-policy",
+      "hanCount": 794
+    },
+    {
+      "url": "https://gongyijichang.biz/tools/brand-compare",
+      "hanCount": 812
+    }
+  ],
+  "longTitles": [
+    {
+      "url": "https://gongyijichang.biz/articles/hk-node-chatgpt-limit",
+      "len": 69,
+      "title": "为什么香港节点打不开 ChatGPT 和 Claude？AI 地区合规限制与分流固定策略详解｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/articles/reset-subscription-token",
+      "len": 67,
+      "title": "机场订阅链接 Token 泄露与流量盗刷怎么办？在线转换泄密原理与 30 秒重置止损教程｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/articles/yaml-vs-base64-sub",
+      "len": 70,
+      "title": "Clash YAML 订阅与通用 Base64 订阅有什么区别？格式原理、转换风险与客户端选型｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/benchmarks/ai-availability",
+      "len": 67,
+      "title": "AI 工具可用性评估：ChatGPT、Claude、Gemini 节点风控逻辑与使用建议｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/benchmarks/streaming",
+      "len": 71,
+      "title": "流媒体可用性解析：Netflix 原生解锁、Disney+、YouTube 送中与 TikTok｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/brands/bianyuanjiedian",
+      "len": 72,
+      "title": "边缘节点机场档案（历史档案 historical）：2026-08-09 直连/IPLC 历史价目｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/brands/firefly",
+      "len": 71,
+      "title": "Firefly（萤火虫）机场档案：IPLC+VLESS、现行6档与2026-08-09历史表隔离｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/brands/guangsuyun-ai-streaming",
+      "len": 75,
+      "title": "光速云 AI 与流媒体资料核对：ChatGPT、Claude、Gemini 与 Netflix 真实边界｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/brands/langwang",
+      "len": 69,
+      "title": "浪网机场档案（历史档案 historical）：2026-08-09 价目与入门流量缺失记录｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/brands/lingdongyun",
+      "len": 70,
+      "title": "灵动云机场档案（历史档案 historical）：2026-08-09 报价与7月测试故障摘要｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/brands/quanqiuyun",
+      "len": 66,
+      "title": "全球云机场档案：Trojan/Shadowsocks 双协议、60+节点与9档完整套餐｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/brands/yifanyun",
+      "len": 72,
+      "title": "一翻云机场档案：Hysteria 2 + VLESS-Reality 三协议、IEPL 与不限时包｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/clash-verge-rev",
+      "len": 79,
+      "title": "Clash Verge Rev 下载、配置与 TUN 模式教程（Windows / macOS / Linux）｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/flclash",
+      "len": 78,
+      "title": "FlClash 下载与配置教程：跨 Windows / Android / macOS / Linux 客户端｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/ios",
+      "len": 69,
+      "title": "iPhone / iPad (iOS) 外区 App Store 代理工具：小火箭与免费方案｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/linux",
+      "len": 69,
+      "title": "Linux 桌面与服务器代理部署：DEB / RPM / AppImage 及 v2rayA｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/macos",
+      "len": 71,
+      "title": "macOS 苹果电脑机场客户端：Intel 与 Apple Silicon (M系列) 安装指南｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/openwrt",
+      "len": 79,
+      "title": "OpenWrt 软路由代理客户端指南：OpenClash、PassWall2、Nikki 与 HomeProxy｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/sing-box",
+      "len": 66,
+      "title": "sing-box 官方客户端指南（SFA / SFI / SFM / Desktop）｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/clients/v2rayn",
+      "len": 69,
+      "title": "v2rayN 下载与多核心教程：Xray / sing-box / Mihomo 桌面客户端｜公益机场 gongyijichang.biz"
+    },
+    {
+      "url": "https://gongyijichang.biz/protocols/",
+      "len": 76,
+      "title": "2026 主流机场代理协议百科：VLESS、Trojan、Shadowsocks 与 Hysteria 2｜公益机场 gongyijichang.biz"
+    }
+  ]
+}

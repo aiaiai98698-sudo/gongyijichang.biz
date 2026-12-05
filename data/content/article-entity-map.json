@@ -1,0 +1,67 @@
+{
+  "/reviews/guangsuyun": [
+    "光速云",
+    "VLESS",
+    "IEPL",
+    "IPLC",
+    "Gomami",
+    "DMIT",
+    "NEBURST",
+    "AMM"
+  ],
+  "/reviews/muguang": [
+    "暮光加速",
+    "BGP",
+    "ChatGPT",
+    "Claude",
+    "muguang5555"
+  ],
+  "/reviews/feimaoyun": [
+    "飞猫云",
+    "flycat888",
+    "学生版",
+    "专属客户端"
+  ],
+  "/reviews/weifeng": [
+    "微风网络",
+    "IEPL",
+    "VLESS",
+    "flat888"
+  ],
+  "/brands/guangsuyun-vs-competitors": [
+    "光速云",
+    "暮光加速",
+    "飞猫云",
+    "微风网络",
+    "星岛梦",
+    "小明 Cloud"
+  ],
+  "/articles/how-to-verify-iepl": [
+    "IEPL",
+    "IPLC",
+    "BGP",
+    "公网直连",
+    "晚高峰抖动"
+  ],
+  "/articles/billing-reset-cycle": [
+    "月付重置周期",
+    "V2Board",
+    "SSPanel",
+    "流量倍率",
+    "365天总量包"
+  ],
+  "/articles/reset-subscription-token": [
+    "订阅Token",
+    "Subconverter",
+    "Clash Verge Rev",
+    "Shadowrocket"
+  ],
+  "/articles/hk-node-chatgpt-limit": [
+    "香港节点",
+    "新加坡节点",
+    "日本节点",
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ]
+}

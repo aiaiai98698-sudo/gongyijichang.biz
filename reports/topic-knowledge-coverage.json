@@ -1,0 +1,11 @@
+{
+  "auditedAt": "2026-12-04",
+  "totalPages": 141,
+  "coverageSummary": {
+    "answeredByV5Certified": 28,
+    "exemptUtilityOrArchive": 49,
+    "historicalL2PartialOrBacklog": 64,
+    "l3PlannedBacklog": 6,
+    "bidirectionalParentChildCoverage": "100% (0 gaps)"
+  }
+}

@@ -1,0 +1,148 @@
+keywordId,primaryKeyword,searchIntent,targetPageId,canonicalUrl,pageType,parentPillarId,ownershipStatus
+KW-001,联系我们,Navigational / Trust & Policy,about--contact,https://gongyijichang.biz/about/contact,InfoPage,/about/,owned
+KW-002,免责声明与商业推广披露（gongyijichang.biz）,Navigational / Trust & Policy,about--disclaimer,https://gongyijichang.biz/about/disclaimer,InfoPage,/about/,owned
+KW-003,数据核实与编辑标准（Editorial & Provenance Policy）,Navigational / Trust & Policy,about--editorial-policy,https://gongyijichang.biz/about/editorial-policy,InfoPage,/about/,owned
+KW-004,关于公益机场（gongyijichang.biz）,Directory / Navigation,about--,https://gongyijichang.biz/about/,SectionIndex,/about/,owned
+KW-005,HTML 网站地图（gongyijichang.biz 全站页面目录）,Navigational / Trust & Policy,about--sitemap,https://gongyijichang.biz/about/sitemap,InfoPage,/about/,owned
+KW-006,机场月付按自然月 1 号重置还是按购买日顺延 30 天？计费周期、倍率与续费防坑指南,How-to / Troubleshooting / Informational,articles--billing-reset-cycle,https://gongyijichang.biz/articles/billing-reset-cycle,LongTailArticle,/articles/,owned
+KW-007,为什么香港节点打不开 ChatGPT 和 Claude？AI 地区合规限制与分流固定策略详解,How-to / Troubleshooting / Informational,articles--hk-node-chatgpt-limit,https://gongyijichang.biz/articles/hk-node-chatgpt-limit,LongTailArticle,/articles/,owned
+KW-008,机场买完后怎么测试是不是真 IEPL 专线？延迟方差、出口与晚高峰判别法,How-to / Troubleshooting / Informational,articles--how-to-verify-iepl,https://gongyijichang.biz/articles/how-to-verify-iepl,LongTailArticle,/articles/,owned
+KW-009,深度专题文章与长尾实战教程索引,Directory / Navigation,articles--,https://gongyijichang.biz/articles/,SectionIndex,/articles/,owned
+KW-010,机场订阅链接 Token 泄露与流量盗刷怎么办？在线转换泄密原理与 30 秒重置止损教程,How-to / Troubleshooting / Informational,articles--reset-subscription-token,https://gongyijichang.biz/articles/reset-subscription-token,LongTailArticle,/articles/,owned
+KW-011,AI 工具可用性评估,Informational / Narrow Intent,benchmarks--ai-availability,https://gongyijichang.biz/benchmarks/ai-availability,TopicHub,/benchmarks/,owned
+KW-012,晚高峰测试方法论,Informational / Narrow Intent,benchmarks--evening-peak-method,https://gongyijichang.biz/benchmarks/evening-peak-method,TopicHub,/benchmarks/,owned
+KW-013,2026-10-19 历史测速资料汇总与数据口径透明报告,Informational / Narrow Intent,benchmarks--historical-data,https://gongyijichang.biz/benchmarks/historical-data,TopicHub,/benchmarks/,owned
+KW-014,机场测评方法论、测速指标、AI可用性与证据透明度全书,Informational + Commercial Hub,benchmarks--,https://gongyijichang.biz/benchmarks/,PillarPage,/benchmarks/,owned
+KW-015,延迟与带宽的真实关系,Informational / Narrow Intent,benchmarks--latency-bandwidth,https://gongyijichang.biz/benchmarks/latency-bandwidth,TopicHub,/benchmarks/,owned
+KW-016,测评方法与证据标准,Informational / Narrow Intent,benchmarks--methodology,https://gongyijichang.biz/benchmarks/methodology,TopicHub,/benchmarks/,owned
+KW-017,丢包率与延迟抖动（Jitter）,Informational / Narrow Intent,benchmarks--packet-loss,https://gongyijichang.biz/benchmarks/packet-loss,TopicHub,/benchmarks/,owned
+KW-018,机场测速指南,Informational / Narrow Intent,benchmarks--speed-tests,https://gongyijichang.biz/benchmarks/speed-tests,TopicHub,/benchmarks/,owned
+KW-019,流媒体可用性解析,Informational / Narrow Intent,benchmarks--streaming,https://gongyijichang.biz/benchmarks/streaming,TopicHub,/benchmarks/,owned
+KW-020,线路拓扑观察指南,Informational / Narrow Intent,benchmarks--topology,https://gongyijichang.biz/benchmarks/topology,TopicHub,/benchmarks/,owned
+KW-021,边缘节点机场档案（历史档案 historical）,Navigational / Entity Profile,brands--bianyuanjiedian,https://gongyijichang.biz/brands/bianyuanjiedian,BrandProfile,/brands/,owned
+KW-022,大佬云机场档案,Navigational / Entity Profile,brands--dalaoyun,https://gongyijichang.biz/brands/dalaoyun,BrandProfile,/brands/,owned
+KW-023,二猫云机场档案,Navigational / Entity Profile,brands--ermaoyun,https://gongyijichang.biz/brands/ermaoyun,BrandProfile,/brands/,owned
+KW-024,飞猫云机场档案,Navigational / Entity Profile,brands--feimaoyun,https://gongyijichang.biz/brands/feimaoyun,BrandProfile,/brands/,owned
+KW-025,Firefly（萤火虫）机场档案,Navigational / Entity Profile,brands--firefly,https://gongyijichang.biz/brands/firefly,BrandProfile,/brands/,owned
+KW-026,光年梯机场档案,Navigational / Entity Profile,brands--guangnianti,https://gongyijichang.biz/brands/guangnianti,BrandProfile,/brands/,owned
+KW-027,光速云 AI 与流媒体资料核对,Commercial Investigation,brands--guangsuyun-ai-streaming,https://gongyijichang.biz/brands/guangsuyun-ai-streaming,BrandDeepDive,/brands/,owned
+KW-028,光速云客户端兼容性,Commercial Investigation,brands--guangsuyun-clients,https://gongyijichang.biz/brands/guangsuyun-clients,BrandDeepDive,/brands/,owned
+KW-029,光速云节点覆盖与 IEPL/IPLC 专线线路口径说明,Commercial Investigation,brands--guangsuyun-nodes,https://gongyijichang.biz/brands/guangsuyun-nodes,BrandDeepDive,/brands/,owned
+KW-030,光速云套餐价格全解,Commercial Investigation,brands--guangsuyun-pricing,https://gongyijichang.biz/brands/guangsuyun-pricing,BrandDeepDive,/brands/,owned
+KW-031,光速云对比竞品,Commercial Comparison,brands--guangsuyun-vs-competitors,https://gongyijichang.biz/brands/guangsuyun-vs-competitors,Comparison,/brands/,owned
+KW-032,光速云机场档案,Navigational / Entity Profile,brands--guangsuyun,https://gongyijichang.biz/brands/guangsuyun,BrandProfile,/brands/,owned
+KW-033,环球梯机场档案,Navigational / Entity Profile,brands--huanqiuti,https://gongyijichang.biz/brands/huanqiuti,BrandProfile,/brands/,owned
+KW-034,33 家机场品牌资料数据库、多维筛选与品牌审计方法论全解,Informational + Commercial Hub,brands--,https://gongyijichang.biz/brands/,PillarPage,/brands/,owned
+KW-035,极连云机场档案,Navigational / Entity Profile,brands--jilianyun,https://gongyijichang.biz/brands/jilianyun,BrandProfile,/brands/,owned
+KW-036,可信云机场档案,Navigational / Entity Profile,brands--kexinyun,https://gongyijichang.biz/brands/kexinyun,BrandProfile,/brands/,owned
+KW-037,快狸机场档案,Navigational / Entity Profile,brands--kuaili,https://gongyijichang.biz/brands/kuaili,BrandProfile,/brands/,owned
+KW-038,浪网机场档案（历史档案 historical）,Navigational / Entity Profile,brands--langwang,https://gongyijichang.biz/brands/langwang,BrandProfile,/brands/,owned
+KW-039,灵动云机场档案（历史档案 historical）,Navigational / Entity Profile,brands--lingdongyun,https://gongyijichang.biz/brands/lingdongyun,BrandProfile,/brands/,owned
+KW-040,灵猫网络机场档案,Navigational / Entity Profile,brands--lingmao,https://gongyijichang.biz/brands/lingmao,BrandProfile,/brands/,owned
+KW-041,榴莲云机场档案,Navigational / Entity Profile,brands--liulianyun,https://gongyijichang.biz/brands/liulianyun,BrandProfile,/brands/,owned
+KW-042,暮光加速机场档案,Navigational / Entity Profile,brands--muguang,https://gongyijichang.biz/brands/muguang,BrandProfile,/brands/,owned
+KW-043,全球云机场档案,Navigational / Entity Profile,brands--quanqiuyun,https://gongyijichang.biz/brands/quanqiuyun,BrandProfile,/brands/,owned
+KW-044,闪电鼠机场档案,Navigational / Entity Profile,brands--shandianshu,https://gongyijichang.biz/brands/shandianshu,BrandProfile,/brands/,owned
+KW-045,闪跃机场档案,Navigational / Entity Profile,brands--shanyue,https://gongyijichang.biz/brands/shanyue,BrandProfile,/brands/,owned
+KW-046,神行加速机场档案,Navigational / Entity Profile,brands--shenxing,https://gongyijichang.biz/brands/shenxing,BrandProfile,/brands/,owned
+KW-047,SOGO云机场档案,Navigational / Entity Profile,brands--sogoyun,https://gongyijichang.biz/brands/sogoyun,BrandProfile,/brands/,owned
+KW-048,速界机场档案,Navigational / Entity Profile,brands--sujie,https://gongyijichang.biz/brands/sujie,BrandProfile,/brands/,owned
+KW-049,梯子云机场档案,Navigational / Entity Profile,brands--tiziyun,https://gongyijichang.biz/brands/tiziyun,BrandProfile,/brands/,owned
+KW-050,U1S1 机场档案,Navigational / Entity Profile,brands--u1s1,https://gongyijichang.biz/brands/u1s1,BrandProfile,/brands/,owned
+KW-051,微风网络机场档案,Navigational / Entity Profile,brands--weifeng,https://gongyijichang.biz/brands/weifeng,BrandProfile,/brands/,owned
+KW-052,唯兔云机场档案,Navigational / Entity Profile,brands--weituyun,https://gongyijichang.biz/brands/weituyun,BrandProfile,/brands/,owned
+KW-053,无忧链接机场档案,Navigational / Entity Profile,brands--wuyoulianjie,https://gongyijichang.biz/brands/wuyoulianjie,BrandProfile,/brands/,owned
+KW-054,小明 Cloud 机场档案,Navigational / Entity Profile,brands--xiaoming-cloud,https://gongyijichang.biz/brands/xiaoming-cloud,BrandProfile,/brands/,owned
+KW-055,星岛梦机场档案,Navigational / Entity Profile,brands--xingdaomeng,https://gongyijichang.biz/brands/xingdaomeng,BrandProfile,/brands/,owned
+KW-056,一翻云机场档案,Navigational / Entity Profile,brands--yifanyun,https://gongyijichang.biz/brands/yifanyun,BrandProfile,/brands/,owned
+KW-057,隐形人机场档案,Navigational / Entity Profile,brands--yinxingren,https://gongyijichang.biz/brands/yinxingren,BrandProfile,/brands/,owned
+KW-058,云界线机场档案,Navigational / Entity Profile,brands--yunjiexian,https://gongyijichang.biz/brands/yunjiexian,BrandProfile,/brands/,owned
+KW-059,宇宙云机场档案（历史档案 historical）,Navigational / Entity Profile,brands--yuzhouyun,https://gongyijichang.biz/brands/yuzhouyun,BrandProfile,/brands/,owned
+KW-060,Android 安卓机场代理客户端推荐与 NekoBox 下载安全警示,Informational / Narrow Intent,clients--android,https://gongyijichang.biz/clients/android,TopicHub,/clients/,owned
+KW-061,Clash Verge Rev 下载、配置与 TUN 模式教程（Windows / macOS / Linux）,Informational / Narrow Intent,clients--clash-verge-rev,https://gongyijichang.biz/clients/clash-verge-rev,TopicHub,/clients/,owned
+KW-062,FlClash 下载与配置教程,Informational / Narrow Intent,clients--flclash,https://gongyijichang.biz/clients/flclash,TopicHub,/clients/,owned
+KW-063,Hiddify 下载与使用教程,Informational / Narrow Intent,clients--hiddify,https://gongyijichang.biz/clients/hiddify,TopicHub,/clients/,owned
+KW-064,2026 第三方代理客户端大全,Informational + Commercial Hub,clients--,https://gongyijichang.biz/clients/,PillarPage,/clients/,owned
+KW-065,iPhone / iPad,Informational / Narrow Intent,clients--ios,https://gongyijichang.biz/clients/ios,TopicHub,/clients/,owned
+KW-066,Karing 下载与配置教程,Informational / Narrow Intent,clients--karing,https://gongyijichang.biz/clients/karing,TopicHub,/clients/,owned
+KW-067,Linux 机场代理客户端,Informational / Narrow Intent,clients--linux,https://gongyijichang.biz/clients/linux,TopicHub,/clients/,owned
+KW-068,macOS 苹果电脑机场客户端,Informational / Narrow Intent,clients--macos,https://gongyijichang.biz/clients/macos,TopicHub,/clients/,owned
+KW-069,OpenWrt 软路由代理客户端指南,Informational / Narrow Intent,clients--openwrt,https://gongyijichang.biz/clients/openwrt,TopicHub,/clients/,owned
+KW-070,客户端安装与首次配置通用流程（从零到连上网络）,Informational / Narrow Intent,clients--setup-guide,https://gongyijichang.biz/clients/setup-guide,TopicHub,/clients/,owned
+KW-071,Shadowrocket（小火箭）iOS 下载、付费说明与订阅导入教程,Informational / Narrow Intent,clients--shadowrocket,https://gongyijichang.biz/clients/shadowrocket,TopicHub,/clients/,owned
+KW-072,sing-box 官方客户端指南（SFA / SFI / SFM / Desktop）,Informational / Narrow Intent,clients--sing-box,https://gongyijichang.biz/clients/sing-box,TopicHub,/clients/,owned
+KW-073,机场订阅是什么？订阅链接导入与格式转换完全教程,Informational / Narrow Intent,clients--subscription-guide,https://gongyijichang.biz/clients/subscription-guide,TopicHub,/clients/,owned
+KW-074,v2rayN 下载与多核心教程,Informational / Narrow Intent,clients--v2rayn,https://gongyijichang.biz/clients/v2rayn,TopicHub,/clients/,owned
+KW-075,Windows 机场代理客户端推荐与下载来源（2026）,Informational / Narrow Intent,clients--windows,https://gongyijichang.biz/clients/windows,TopicHub,/clients/,owned
+KW-076,免费机场能长期用吗？免费试用机制与低成本替代解析,Informational / Narrow Intent,free--free-airports,https://gongyijichang.biz/free/free-airports,TopicHub,/free/,owned
+KW-077,免费节点是什么？公开节点的寿命、协议特征与安全边界,Informational / Narrow Intent,free--free-nodes,https://gongyijichang.biz/free/free-nodes,TopicHub,/free/,owned
+KW-078,免费VPN知识,Informational / Narrow Intent,free--free-vpn-guide,https://gongyijichang.biz/free/free-vpn-guide,TopicHub,/free/,owned
+KW-079,免费机场与付费机场的区别,Informational / Narrow Intent,free--free-vs-paid,https://gongyijichang.biz/free/free-vs-paid,TopicHub,/free/,owned
+KW-080,公益机场指南与免费机场知识百科,Informational + Commercial Hub,free--,https://gongyijichang.biz/free/,PillarPage,/free/,owned
+KW-081,免费机场安全吗？流量劫持、DNS污染与恶意客户端风险拆解,Informational / Narrow Intent,free--risks,https://gongyijichang.biz/free/risks,TopicHub,/free/,owned
+KW-082,公益机场是什么？公益节点性质、运行成本与常见商业套路,Informational / Narrow Intent,free--what-is-gongyi,https://gongyijichang.biz/free/what-is-gongyi,TopicHub,/free/,owned
+KW-083,公益机场（gongyijichang.biz）,Navigational / Brand Hub,home,https://gongyijichang.biz/,Home,/,owned
+KW-084,BGP 线路与智能调度解析,Informational / Narrow Intent,nodes--bgp,https://gongyijichang.biz/nodes/bgp,TopicHub,/nodes/,owned
+KW-085,香港节点详解,Informational / Narrow Intent,nodes--hong-kong,https://gongyijichang.biz/nodes/hong-kong,TopicHub,/nodes/,owned
+KW-086,IEPL 线路详解,Informational / Narrow Intent,nodes--iepl,https://gongyijichang.biz/nodes/iepl,TopicHub,/nodes/,owned
+KW-087,机场节点知识百科,Informational + Commercial Hub,nodes--,https://gongyijichang.biz/nodes/,PillarPage,/nodes/,owned
+KW-088,IPLC 线路详解,Informational / Narrow Intent,nodes--iplc,https://gongyijichang.biz/nodes/iplc,TopicHub,/nodes/,owned
+KW-089,日本节点详解,Informational / Narrow Intent,nodes--japan,https://gongyijichang.biz/nodes/japan,TopicHub,/nodes/,owned
+KW-090,机场节点推荐（2026）,Informational / Narrow Intent,nodes--recommend,https://gongyijichang.biz/nodes/recommend,TopicHub,/nodes/,owned
+KW-091,中转与直连的区别,Informational / Narrow Intent,nodes--relay-vs-direct,https://gongyijichang.biz/nodes/relay-vs-direct,TopicHub,/nodes/,owned
+KW-092,新加坡节点详解,Informational / Narrow Intent,nodes--singapore,https://gongyijichang.biz/nodes/singapore,TopicHub,/nodes/,owned
+KW-093,台湾节点详解,Informational / Narrow Intent,nodes--taiwan,https://gongyijichang.biz/nodes/taiwan,TopicHub,/nodes/,owned
+KW-094,美国节点详解,Informational / Narrow Intent,nodes--usa,https://gongyijichang.biz/nodes/usa,TopicHub,/nodes/,owned
+KW-095,年付机场与折算防坑,Informational / Narrow Intent,pricing--annual,https://gongyijichang.biz/pricing/annual,TopicHub,/pricing/,owned
+KW-096,机场套餐预算选择,Informational / Narrow Intent,pricing--budget-guide,https://gongyijichang.biz/pricing/budget-guide,TopicHub,/pricing/,owned
+KW-097,便宜机场套餐分析,Informational / Narrow Intent,pricing--cheap,https://gongyijichang.biz/pricing/cheap,TopicHub,/pricing/,owned
+KW-098,大流量机场套餐对比（500GB–3000GB/月）,Informational / Narrow Intent,pricing--high-traffic,https://gongyijichang.biz/pricing/high-traffic,TopicHub,/pricing/,owned
+KW-099,机场价格体系、计费周期与单位成本核算全书（2026 真实比价）,Informational + Commercial Hub,pricing--,https://gongyijichang.biz/pricing/,PillarPage,/pricing/,owned
+KW-100,月付机场指南,Informational / Narrow Intent,pricing--monthly,https://gongyijichang.biz/pricing/monthly,TopicHub,/pricing/,owned
+KW-101,一次性流量套餐全解析,Informational / Narrow Intent,pricing--one-time,https://gongyijichang.biz/pricing/one-time,TopicHub,/pricing/,owned
+KW-102,不限时套餐真的“永久不过期”吗？有效边界与备用用法指南,Informational / Narrow Intent,pricing--unlimited-time,https://gongyijichang.biz/pricing/unlimited-time,TopicHub,/pricing/,owned
+KW-103,机场套餐性价比核算,Informational / Narrow Intent,pricing--value,https://gongyijichang.biz/pricing/value,TopicHub,/pricing/,owned
+KW-104,Hysteria 2,Informational / Narrow Intent,protocols--hysteria2,https://gongyijichang.biz/protocols/hysteria2,TopicHub,/protocols/,owned
+KW-105,2026 主流机场代理协议百科,Informational + Commercial Hub,protocols--,https://gongyijichang.biz/protocols/,PillarPage,/protocols/,owned
+KW-106,Shadowsocks,Informational / Narrow Intent,protocols--shadowsocks,https://gongyijichang.biz/protocols/shadowsocks,TopicHub,/protocols/,owned
+KW-107,Trojan 协议详解,Informational / Narrow Intent,protocols--trojan,https://gongyijichang.biz/protocols/trojan,TopicHub,/protocols/,owned
+KW-108,VLESS 与 VLESS-Reality 协议详解,Informational / Narrow Intent,protocols--vless,https://gongyijichang.biz/protocols/vless,TopicHub,/protocols/,owned
+KW-109,新手机场选择指南,Informational / Narrow Intent,recommend--beginners,https://gongyijichang.biz/recommend/beginners,TopicHub,/recommend/,owned
+KW-110,好用的机场怎么判断？2026 日常可用性评估指南,Informational / Narrow Intent,recommend--best,https://gongyijichang.biz/recommend/best,TopicHub,/recommend/,owned
+KW-111,2026 性价比机场筛选与单位成本核算指南,Informational / Narrow Intent,recommend--budget,https://gongyijichang.biz/recommend/budget,TopicHub,/recommend/,owned
+KW-112,便宜机场指南,Informational / Narrow Intent,recommend--cheap,https://gongyijichang.biz/recommend/cheap,TopicHub,/recommend/,owned
+KW-113,机场品牌对比方法论,Informational / Narrow Intent,recommend--compare,https://gongyijichang.biz/recommend/compare,TopicHub,/recommend/,owned
+KW-114,2026 机场推荐与机场VPN综合选型指南,Informational + Commercial Hub,recommend--,https://gongyijichang.biz/recommend/,PillarPage,/recommend/,owned
+KW-115,机场排行榜与商业推荐展示口径说明,Informational / Narrow Intent,recommend--rankings,https://gongyijichang.biz/recommend/rankings,TopicHub,/recommend/,owned
+KW-116,稳定机场与VPN机场选择标准,Informational / Narrow Intent,recommend--stable,https://gongyijichang.biz/recommend/stable,TopicHub,/recommend/,owned
+KW-117,飞猫云深度评测,Commercial Investigation,reviews--feimaoyun,https://gongyijichang.biz/reviews/feimaoyun,BrandReview,/reviews/,owned
+KW-118,光速云深度评测（2026）,Commercial Investigation,reviews--guangsuyun,https://gongyijichang.biz/reviews/guangsuyun,BrandReview,/reviews/,owned
+KW-119,重点机场品牌深度评测中心,Directory / Navigation,reviews--,https://gongyijichang.biz/reviews/,SectionIndex,/reviews/,owned
+KW-120,暮光加速深度评测,Commercial Investigation,reviews--muguang,https://gongyijichang.biz/reviews/muguang,BrandReview,/reviews/,owned
+KW-121,微风网络深度评测,Commercial Investigation,reviews--weifeng,https://gongyijichang.biz/reviews/weifeng,BrandReview,/reviews/,owned
+KW-122,机场失联或跑路后的替代方案与容灾组合建议,Informational / Narrow Intent,risk--alternatives,https://gongyijichang.biz/risk/alternatives,TopicHub,/risk/,owned
+KW-123,机场跑路风险预防指南,Informational / Narrow Intent,risk--exit-scam,https://gongyijichang.biz/risk/exit-scam,TopicHub,/risk/,owned
+KW-124,免费节点与非官方改包客户端风险深度警告,Informational / Narrow Intent,risk--free-node-risks,https://gongyijichang.biz/risk/free-node-risks,TopicHub,/risk/,owned
+KW-125,机场风险情报与安全消费指南中心,Informational + Commercial Hub,risk--,https://gongyijichang.biz/risk/,PillarPage,/risk/,owned
+KW-126,隐私与安全知识,Informational / Narrow Intent,risk--privacy-security,https://gongyijichang.biz/risk/privacy-security,TopicHub,/risk/,owned
+KW-127,机场退款与售后规则说明,Informational / Narrow Intent,risk--refund-support,https://gongyijichang.biz/risk/refund-support,TopicHub,/risk/,owned
+KW-128,机场品牌参数横向 PK 工具,Transactional / Interactive Task,tools--brand-compare,https://gongyijichang.biz/tools/brand-compare,Tool,/tools/,owned
+KW-129,33 家机场品牌多维筛选器,Transactional / Interactive Task,tools--brand-filter,https://gongyijichang.biz/tools/brand-filter,Tool,/tools/,owned
+KW-130,套餐预算计算器,Transactional / Interactive Task,tools--budget-calculator,https://gongyijichang.biz/tools/budget-calculator,Tool,/tools/,owned
+KW-131,代理客户端兼容性查询工具,Transactional / Interactive Task,tools--client-compatibility,https://gongyijichang.biz/tools/client-compatibility,Tool,/tools/,owned
+KW-132,消费决策工具中心,Directory / Navigation,tools--,https://gongyijichang.biz/tools/,SectionIndex,/tools/,owned
+KW-133,机场价格比较器,Transactional / Interactive Task,tools--price-compare,https://gongyijichang.biz/tools/price-compare,Tool,/tools/,owned
+KW-134,节点地区选择指南,Transactional / Interactive Task,tools--region-guide,https://gongyijichang.biz/tools/region-guide,Tool,/tools/,owned
+KW-135,机场流量使用计算器,Transactional / Interactive Task,tools--traffic-calculator,https://gongyijichang.biz/tools/traffic-calculator,Tool,/tools/,owned
+KW-136,客户端显示已连接却无法上网怎么办？端口、TUN 与浏览器插件冲突排查,Informational / Narrow Intent,troubleshooting--cannot-connect,https://gongyijichang.biz/troubleshooting/cannot-connect,TopicHub,/troubleshooting/,owned
+KW-137,机场连接异常三分钟定位法,Informational / Narrow Intent,troubleshooting--connection-error,https://gongyijichang.biz/troubleshooting/connection-error,TopicHub,/troubleshooting/,owned
+KW-138,代理 DNS 与 Fake-IP 问题排查,Informational / Narrow Intent,troubleshooting--dns-issues,https://gongyijichang.biz/troubleshooting/dns-issues,TopicHub,/troubleshooting/,owned
+KW-139,机场连接故障分层诊断百科,Informational + Commercial Hub,troubleshooting--,https://gongyijichang.biz/troubleshooting/,PillarPage,/troubleshooting/,owned
+KW-140,节点全部超时（Timeout）排查,Informational / Narrow Intent,troubleshooting--node-timeout,https://gongyijichang.biz/troubleshooting/node-timeout,TopicHub,/troubleshooting/,owned
+KW-141,机场订阅失败怎么办？拉取超时、YAML 报错与格式不匹配排查,Informational / Narrow Intent,troubleshooting--subscription-failed,https://gongyijichang.biz/troubleshooting/subscription-failed,TopicHub,/troubleshooting/,owned
+KW-142,校园网与限制网络环境下代理丢包排查与协议选择实战指南,How-to / Troubleshooting / Informational,articles--campus-network-tuning,https://gongyijichang.biz/articles/campus-network-tuning,LongTailArticle,/articles/,owned
+KW-143,新手购买首个机场套餐后前 7 天怎么测试验收？逐日实操检查清单与续费决策表,How-to / Checklist / Decision,articles--first-purchase-7day-check,https://gongyijichang.biz/articles/first-purchase-7day-check,LongTailArticle,/articles/,owned
+KW-144,光速云全部 7 档套餐怎么选？按流量、设备场景与风险容忍度的横向决策手册,Commercial + Comparison / Decision,articles--guangsuyun-plan-comparison,https://gongyijichang.biz/articles/guangsuyun-plan-comparison,LongTailArticle,/articles/,owned
+KW-145,5元月付与百元内便宜机场真的能用吗？真实容纳量、隐形成本与适用边界核算,Informational + Commercial Comparison,articles--low-budget-usage-math,https://gongyijichang.biz/articles/low-budget-usage-math,LongTailArticle,/articles/,owned
+KW-146,公开公益节点与假冒“永久免费”引流站怎么辨别？六大照妖镜与防骗实战清单,How-to / Risk Warning / Informational,articles--spot-fake-gongyi-nodes,https://gongyijichang.biz/articles/spot-fake-gongyi-nodes,LongTailArticle,/articles/,owned
+KW-147,Clash YAML 订阅与通用 Base64 订阅有什么区别？格式原理、转换风险与客户端选型,How-to / Technical Comparison / Informational,articles--yaml-vs-base64-sub,https://gongyijichang.biz/articles/yaml-vs-base64-sub,LongTailArticle,/articles/,owned

@@ -1,0 +1,125 @@
+{
+  "auditedAt": "2026-12-04T13:50:00.064Z",
+  "totalPages": 140,
+  "totalEdges": 13484,
+  "internalOccurrences": 11861,
+  "contentInternalOccurrences": 2868,
+  "externalEdges": 285,
+  "brokenLinksCount": 4,
+  "brokenLinks": [
+    {
+      "sourceUrl": "/articles/billing-reset-cycle",
+      "rawHref": "/articles/",
+      "resolvedUrl": "/articles",
+      "placement": "breadcrumb",
+      "anchorText": "articles"
+    },
+    {
+      "sourceUrl": "/articles/hk-node-chatgpt-limit",
+      "rawHref": "/articles/",
+      "resolvedUrl": "/articles",
+      "placement": "breadcrumb",
+      "anchorText": "articles"
+    },
+    {
+      "sourceUrl": "/articles/how-to-verify-iepl",
+      "rawHref": "/articles/",
+      "resolvedUrl": "/articles",
+      "placement": "breadcrumb",
+      "anchorText": "articles"
+    },
+    {
+      "sourceUrl": "/articles/reset-subscription-token",
+      "rawHref": "/articles/",
+      "resolvedUrl": "/articles",
+      "placement": "breadcrumb",
+      "anchorText": "articles"
+    }
+  ],
+  "brokenFragmentsCount": 1,
+  "brokenFragments": [
+    {
+      "sourceUrl": "/clients/android",
+      "targetUrl": "/clients/v2rayn",
+      "rawHref": "/clients/v2rayn#android",
+      "fragment": "android",
+      "placement": "content",
+      "anchorText": "v2rayNG"
+    }
+  ],
+  "nonCanonicalLinksCount": 1953,
+  "nonCanonicalUniqueTargets": [
+    "/recommend/ -> /recommend",
+    "/free/ -> /free",
+    "/brands/ -> /brands",
+    "/reviews/ -> /reviews",
+    "/pricing/ -> /pricing",
+    "/nodes/ -> /nodes",
+    "/protocols/ -> /protocols",
+    "/benchmarks/ -> /benchmarks",
+    "/clients/ -> /clients",
+    "/troubleshooting/ -> /troubleshooting",
+    "/tools/ -> /tools",
+    "/about/ -> /about",
+    "/risk/ -> /risk"
+  ],
+  "affiliateIssuesCount": 0,
+  "affiliateIssues": [],
+  "fullOrphansCount": 0,
+  "fullOrphans": [],
+  "contentOrphansCount": 0,
+  "contentOrphans": [],
+  "fullUnreachableCount": 0,
+  "fullUnreachable": [],
+  "contentUnreachableCount": 0,
+  "contentUnreachable": [],
+  "contentDepthGt3Count": 0,
+  "contentDepthGt3": [],
+  "cannibalizationCandidatesCount": 5,
+  "cannibalizationCandidates": [
+    {
+      "urlA": "/clients/android",
+      "titleA": "Android 安卓机场代理客户端推荐与 NekoBox 下载安全警示",
+      "urlB": "/clients/windows",
+      "titleB": "Windows 机场代理客户端推荐与下载来源（2026）",
+      "titleBigramJaccard": 0.579,
+      "body4GramJaccard": 0.018
+    },
+    {
+      "urlA": "/clients/ios",
+      "titleA": "iPhone / iPad (iOS) 机场代理客户端：Shadowrocket 与免费替代指南",
+      "urlB": "/clients/linux",
+      "titleB": "Linux 机场代理客户端：DEB / RPM / AppImage 与无桌面 v2rayA 指南",
+      "titleBigramJaccard": 0.471,
+      "body4GramJaccard": 0.017
+    },
+    {
+      "urlA": "/brands/huanqiuti",
+      "titleA": "环球梯机场档案：年付约5.6元/月60G规格与无Hash入口保留",
+      "urlB": "/brands/kexinyun",
+      "titleB": "可信云机场档案：25元150G IEPL+VLESS 第三方支持与中性实测缺失说明",
+      "titleBigramJaccard": 0.081,
+      "body4GramJaccard": 0.251
+    },
+    {
+      "urlA": "/brands/lingmao",
+      "titleA": "灵猫网络机场档案：专属客户端、85元年付小包与旧19元摘要差异说明",
+      "urlB": "/brands/yifanyun",
+      "titleB": "一翻云机场档案：Hysteria 2 + VLESS-Reality 三协议、IEPL 与不限时包",
+      "titleBigramJaccard": 0.081,
+      "body4GramJaccard": 0.236
+    },
+    {
+      "urlA": "/brands/jilianyun",
+      "titleA": "极连云机场档案：18元100G IEPL 双端支持与待补充字段核查",
+      "urlB": "/brands/liulianyun",
+      "titleB": "榴莲云机场档案：5.6元平价档中“协议未统一提供”提示",
+      "titleBigramJaccard": 0.147,
+      "body4GramJaccard": 0.227
+    }
+  ],
+  "v5CertifiedPages": 28,
+  "v5CertifiedPass": 28,
+  "l2BacklogDebtCount": 64,
+  "exemptCount": 48
+}

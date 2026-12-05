@@ -1,0 +1,56 @@
+{
+  "project": "gongyijichang-biz",
+  "site": "https://gongyijichang.biz",
+  "domainSource": "docs/.vitepress/config.ts (SITE_URL) & reports/site-quality-gates.json",
+  "stage": "awaiting-deployment",
+  "updatedAt": "2026-12-05T13:24:00+08:00",
+  "urlScope": {
+    "htmlFilesIncl404": 148,
+    "canonicalIndexablePages": 147,
+    "sitemapUrls": 147,
+    "keywordOwnershipRows": 147
+  },
+  "baselines": {
+    "l1PillarPass": "10 / 10",
+    "l2SecondaryPass": "78 / 78",
+    "l3ThirdLevelPass": "15 / 15",
+    "siteLinkAuditEdges": 21059,
+    "brokenLinks": 0,
+    "fullOrphans": 0,
+    "cannibalizationCandidates": 0
+  },
+  "gates": {
+    "A_contentAndDepth": "pass",
+    "B_technicalSeoGeoAeo": "pass",
+    "C_internalLinksAndUx": "pass",
+    "D_localBuildAndPlatformPrep": "pass",
+    "E_productionOnlineVerification": "awaiting-deployment",
+    "F_searchPlatformOwnershipAndSubmit": "not-run"
+  },
+  "flags": {
+    "localPass": true,
+    "onlineVerified": false,
+    "platformVerified": false,
+    "submitted": false,
+    "indexedConfirmed": false
+  },
+  "modifiedFiles": [
+    "docs/.vitepress/config.ts",
+    "docs/.vitepress/components/FaqSection.vue",
+    "docs/.vitepress/theme/index.ts",
+    "docs/.vitepress/theme/Layout.vue",
+    "docs/about/editorial-policy.md",
+    "docs/about/contact.md",
+    "docs/tools/traffic-calculator.md",
+    "docs/tools/region-guide.md",
+    "scripts/seo-audit.mjs",
+    "scripts/audit-prelaunch-seo.mjs",
+    "package.json"
+  ],
+  "pendingUserActions": [
+    "确认或授权 git commit / 静态产物部署至 https://gongyijichang.biz",
+    "生产环境启用强制 HTTPS 与 www -> gongyijichang.biz 301 重定向（Apache 请取消 .htaccess 第 15-17 行注释，Cloudflare/Nginx 请在边缘配置）",
+    "按 reports/search-platform-setup.md 完成 Google Search Console / Bing / 百度 / 神马真实所有权验证与 Sitemap 提交",
+    "线上抽检 /robots.txt、/sitemap.xml、/ 及随机不存在路径的真实 HTTP 200/404 响应头"
+  ]
+}

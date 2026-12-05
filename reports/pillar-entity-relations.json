@@ -1,0 +1,115 @@
+{
+  "site": "https://gongyijichang.biz",
+  "brandName": "公益机场 (Gongyi Airport)",
+  "primaryPromotedBrand": {
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+    "couponCode": "AMM",
+    "mentionedInPillars": [
+      "/recommend/",
+      "/free/",
+      "/brands/",
+      "/pricing/",
+      "/nodes/",
+      "/clients/",
+      "/benchmarks/",
+      "/troubleshooting/",
+      "/risk/",
+      "/protocols/"
+    ]
+  },
+  "pillarTopics": [
+    {
+      "url": "/recommend/",
+      "primaryKeyword": "机场推荐",
+      "priority": "S"
+    },
+    {
+      "url": "/free/",
+      "primaryKeyword": "公益机场",
+      "priority": "S"
+    },
+    {
+      "url": "/brands/",
+      "primaryKeyword": "机场品牌库",
+      "priority": "S"
+    },
+    {
+      "url": "/pricing/",
+      "primaryKeyword": "机场价格",
+      "priority": "S"
+    },
+    {
+      "url": "/nodes/",
+      "primaryKeyword": "机场节点",
+      "priority": "A"
+    },
+    {
+      "url": "/clients/",
+      "primaryKeyword": "代理客户端",
+      "priority": "A"
+    },
+    {
+      "url": "/benchmarks/",
+      "primaryKeyword": "机场测评",
+      "priority": "A"
+    },
+    {
+      "url": "/troubleshooting/",
+      "primaryKeyword": "订阅失败",
+      "priority": "B"
+    },
+    {
+      "url": "/risk/",
+      "primaryKeyword": "机场跑路风险",
+      "priority": "B"
+    },
+    {
+      "url": "/protocols/",
+      "primaryKeyword": "VLESS协议",
+      "priority": "B"
+    }
+  ],
+  "exemptPages": [
+    {
+      "url": "/tools/",
+      "reason": "纯交互工具枢纽页"
+    },
+    {
+      "url": "/about/",
+      "reason": "独立声明与关于页面"
+    },
+    {
+      "url": "/reviews/",
+      "reason": "单品牌深评聚合索引页"
+    }
+  ],
+  "brandDatasetSummary": {
+    "totalBrands": 33,
+    "commercialRecommendedCount": 14,
+    "historicalMarkedSlugs": [
+      "yuzhouyun",
+      "lingdongyun",
+      "langwang",
+      "bianyuanjiedian"
+    ],
+    "supportedProtocolsInAudit": [
+      "VLESS",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ]
+  },
+  "clientEcosystemSummary": {
+    "totalClientsInDb": 24,
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS / iPadOS",
+      "macOS",
+      "Linux",
+      "OpenWrt"
+    ]
+  }
+}
